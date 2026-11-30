@@ -1,6 +1,6 @@
 # Hypothesis draft: deployment-aware compression metrics
 
-_Regenerated 2026-11-26T16:10:30+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-11-30T17:59:23+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
