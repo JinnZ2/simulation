@@ -1,36 +1,36 @@
 # Hypothesis engine run report
 
-Run at: 2026-11-30T17:59:23+00:00
+Run at: 2026-12-04T06:41:40+00:00
 
 ## Stage counts
 
 - **topics**: 8
-- **raw_findings**: 185
-- **new_findings**: 25
+- **raw_findings**: 195
+- **new_findings**: 35
 - **duplicates_skipped**: 160
-- **claims_staked**: 25
+- **claims_staked**: 35
 - **routed_to_unknown**: 0
-- **test_pass**: 139
-- **test_fail**: 29
-- **test_untested**: 145
-- **modify_reformulated**: 8
-- **modify_escape_hatched**: 3
+- **test_pass**: 172
+- **test_fail**: 56
+- **test_untested**: 148
+- **modify_reformulated**: 19
+- **modify_escape_hatched**: 6
 - **hidden_variable_suggestions**: []
 - **hypothesis_files**: 8
-- **new_hypotheses**: ['compression composition and ordering', 'structured sparsity and hardware-matched pruning', 'world models and curiosity-driven learning', 'activation-aware quantization', 'deployment-aware compression metrics', 'representation geometry under compression', 'calibration and falsifiability of LLM agents', 'hidden variable detection / causal discovery from residuals']
-- **total_claims_in_tree**: 922
+- **new_hypotheses**: ['hidden variable detection / causal discovery from residuals', 'deployment-aware compression metrics', 'world models and curiosity-driven learning', 'representation geometry under compression', 'compression composition and ordering', 'calibration and falsifiability of LLM agents', 'structured sparsity and hardware-matched pruning', 'activation-aware quantization']
+- **total_claims_in_tree**: 951
 
 ## New hypotheses
 NEW HYPOTHESIS
 
-- compression composition and ordering
-- structured sparsity and hardware-matched pruning
-- world models and curiosity-driven learning
-- activation-aware quantization
-- deployment-aware compression metrics
-- representation geometry under compression
-- calibration and falsifiability of LLM agents
 - hidden variable detection / causal discovery from residuals
+- deployment-aware compression metrics
+- world models and curiosity-driven learning
+- representation geometry under compression
+- compression composition and ordering
+- calibration and falsifiability of LLM agents
+- structured sparsity and hardware-matched pruning
+- activation-aware quantization
 
 ## Top hidden-variable suspects
 

@@ -1,6 +1,6 @@
 # Hypothesis draft: representation geometry under compression
 
-_Regenerated 2026-11-30T17:59:23+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-04T06:41:40+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -19,7 +19,7 @@ Status: **NEW HYPOTHESIS** (8 surviving claims)
 - (0.80) On topic representation geometry under compression, T HE U NION OF M ANIFOLDS H YPOTHESIS reports: (no abstract) — [source](https://www.semanticscholar.org/paper/cf7f407d4b173eb36d2d308ca75a84bd35271693)
 - (0.80) On topic representation geometry under compression, Deep Generative Models through the Lens of the Manifold Hypothesis: A Survey and New Connections reports: In recent years there has been increased interest in understanding the interplay between deep generative models (DGMs) and the manifold hypothesis. [restricted: narrower scope within representation geometry under compression (run 2026-09-21)] — [source](https://doi.org/10.48550/arXiv.2404.02954)
 - (0.80) On topic representation geometry under compression, Rethinking Centered Kernel Alignment in Knowledge Distillation reports: Knowledge distillation has emerged as a highly effective method for bridging the representation discrepancy between large-scale models and lightweight models. [restricted: narrower scope within representation geometry under compression (run 2026-09-28)] — [source](https://doi.org/10.48550/arXiv.2401.11824)
-- (0.75) On topic representation geometry under compression, A gene informed benchmark for BioScoring of pathology foundation models reports: Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. — [source](http://arxiv.org/abs/2611.34930v1)
+- (0.80) On topic representation geometry under compression, A gene informed benchmark for BioScoring of pathology foundation models reports: Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. — [source](http://arxiv.org/abs/2611.34930v1)
 
 ## Contradicted/refuted claims
 
