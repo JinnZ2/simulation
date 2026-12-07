@@ -1,6 +1,6 @@
 # Hypothesis draft: hidden variable detection / causal discovery from residuals
 
-_Regenerated 2026-12-04T06:41:40+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-07T18:04:07+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic hidden variable detection / causal discovery from residuals, Joint Estimation of Sparse Multilayer Networks via Graph Limits reports: Network datasets in modern applications often involve multiple types of interactions occurring over a shared set of individuals.
 
-Status: **NEW HYPOTHESIS** (52 surviving claims)
+Status: **NEW HYPOTHESIS** (54 surviving claims)
 
 ## Supporting claims
 
@@ -57,7 +57,9 @@ Status: **NEW HYPOTHESIS** (52 surviving claims)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, On the Complete Feature Set for ADHD Classification in Children and Adolescents Based on EEG Signals reports: Attention-deficit/hyperactivity disorder is a neurodevelopmental condition that can affect attention, activity and impulse control. — [source](http://arxiv.org/abs/2611.27970v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, Magnons in solids with correlated atomic and nanoscale disorder reports: Atomic defects and disorder affect both the microscopic magnon excitations and the macroscopic physical properties of real-world magnetic materials. — [source](http://arxiv.org/abs/2611.34926v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, On a local hidden-variable model for postselected EPR correlations reports: A theoretical and numerical analysis of a Bell-type experiment is presented, where linear polarization measurements on nonmaximally entangled two-qubit states are modeled through a sigmoid-based threshold mechanism that violates the fair-sampling assumption required by the CHSH inequality. — [source](https://doi.org/10.1016/j.physo.2026.100462)
-- (0.75) On topic hidden variable detection / causal discovery from residuals, Bench the Weights: Can AI Agents Debug Neural Networks? reports: Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. — [source](http://arxiv.org/abs/2611.37936v1)
+- (0.80) On topic hidden variable detection / causal discovery from residuals, Bench the Weights: Can AI Agents Debug Neural Networks? reports: Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. — [source](http://arxiv.org/abs/2611.37936v1)
+- (0.75) On topic hidden variable detection / causal discovery from residuals, Introspective Features for Failure Prediction in Vision-Language-Action Models reports: Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. — [source](http://arxiv.org/abs/2612.06308v1)
+- (0.75) On topic hidden variable detection / causal discovery from residuals, What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages reports: Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. — [source](http://arxiv.org/abs/2612.06303v1)
 - (0.71) On topic hidden variable detection / causal discovery from residuals, High-recall causal discovery for autocorrelated time series with latent confounders reports: We present a new method for linear and nonlinear, lagged and contemporaneous constraint-based causal discovery from observational time series in the presence of latent confounders. — [source](https://doi.org/10.48550/arXiv.2007.01884)
 - (0.71) On topic hidden variable detection / causal discovery from residuals, What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network? reports: It is easy to record the loss or weight norm at each step of neural network training. — [source](http://arxiv.org/abs/2611.37938v1)
 - (0.67) On topic hidden variable detection / causal discovery from residuals, Causal discovery from time-series discrete data in the presence of latent confounders. reports: Learning causal structures from discrete time series data presents significant challenges, particularly in the presence of unobserved variables, or latent confounders, which are frequently encountered in real-world scenarios. — [source](https://doi.org/10.1016/j.neunet.2026.109426)

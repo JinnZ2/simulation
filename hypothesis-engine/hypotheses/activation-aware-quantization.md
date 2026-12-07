@@ -1,6 +1,6 @@
 # Hypothesis draft: activation-aware quantization
 
-_Regenerated 2026-12-04T06:41:40+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-07T18:04:07+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic activation-aware quantization, Compressive Domains and a Bound for the Number of Components of the Fixed Locus of a Self-Map of the Berkovich Line reports: We introduce the notion of a "compressive domain" for the action of a rational function on the Berkovich projective line over a complete nontrivially-valued algebraically closed nonarchimedean field.
 
-Status: **NEW HYPOTHESIS** (149 surviving claims)
+Status: **NEW HYPOTHESIS** (150 surviving claims)
 
 ## Supporting claims
 
@@ -42,6 +42,8 @@ Status: **NEW HYPOTHESIS** (149 surviving claims)
 - (0.83) On topic activation-aware quantization, Locally infrared finite two-loop amplitudes for multi Higgs production in association with one jet reports: We study the two-loop amplitudes for multi-Higgs production through a massive top-quark loop in association with one jet. — [source](http://arxiv.org/abs/2611.24916v1)
 - (0.83) On topic activation-aware quantization, Non-penetrating World Models reports: We study a new problem of preventing object penetration in interactive video world models. — [source](http://arxiv.org/abs/2611.27963v1)
 - (0.83) On topic activation-aware quantization, CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation reports: Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. — [source](http://arxiv.org/abs/2611.37948v1)
+- (0.83) On topic activation-aware quantization, A Landscape from a Polytope: One Million Candidate de Sitter Vacua reports: We construct 1,159,086 candidate de Sitter vacua in compactifications of type IIB string theory, at leading order in the $α'$ and $g_s$ expansions. — [source](http://arxiv.org/abs/2612.06295v1)
+- (0.83) On topic activation-aware quantization, On the Neumann problem for the $k$-Hessian equation in uniformly convex domains reports: In this paper, we solve the Neumann and Robin problems for the $k$-Hessian equation, $3\leq k\leq n-1$, in bounded uniformly convex $C^{2,1}$ domains $Ω$ with $C^{1,1}$ boundary values. — [source](http://arxiv.org/abs/2612.06290v1)
 - (0.82) On topic activation-aware quantization, PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 reports: It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. — [source](http://arxiv.org/abs/2611.37942v1)
 - (0.80) On topic activation-aware quantization, Compressive Domains and a Bound for the Number of Components of the Fixed Locus of a Self-Map of the Berkovich Line reports: We introduce the notion of a "compressive domain" for the action of a rational function on the Berkovich projective line over a complete nontrivially-valued algebraically closed nonarchimedean field. — [source](http://arxiv.org/abs/2608.14545v1)
 - (0.80) On topic activation-aware quantization, Learning-to-Transition for Large-scale and High-Order MIMO Detection reports: High-order multiple-input multiple-output (MIMO) detection requires efficient search over a large discrete symbol space while producing reliable soft information for channel decoding. — [source](http://arxiv.org/abs/2608.14511v1)
@@ -145,12 +147,11 @@ Status: **NEW HYPOTHESIS** (149 surviving claims)
 - (0.80) On topic activation-aware quantization, An algebraic quantization of gravity from the null cone reports: We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. — [source](http://arxiv.org/abs/2611.34924v1)
 - (0.80) On topic activation-aware quantization, $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents reports: Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. — [source](http://arxiv.org/abs/2611.34920v1)
 - (0.80) On topic activation-aware quantization, DexNDF: Object-Aware Geometric Dexterous Hand Priors reports: Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. — [source](http://arxiv.org/abs/2612.06306v1)
+- (0.80) On topic activation-aware quantization, The number of labeled partial orders and topologies on 20 points reports: The number of labeled partial orders, or equivalently labeled $T_0$ topologies, on a set of twenty points is $P(20)=2318349898859360533546006682188851320190219$. — [source](http://arxiv.org/abs/2612.07927v1)
 - (0.78) On topic activation-aware quantization, Model Carving: Training Transformers That Optimize Their Own Topology reports: Machine learning has largely kept separate the choice of architecture and the process of training. — [source](http://arxiv.org/abs/2611.27962v1)
 - (0.75) On topic activation-aware quantization, Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD? reports: Differentially Private Stochastic Gradient Descent (DP-SGD) is a leading approach for privacy-preserving fine-tuning of large language models (LLMs). — [source](http://arxiv.org/abs/2609.40335v1)
 - (0.75) On topic activation-aware quantization, Geometric Algebra for Neural Networks: A Survey reports: Geometric algebra (GA) unifies geometric primitives and transformations in a single algebraic framework. — [source](http://arxiv.org/abs/2610.30121v1)
 - (0.75) On topic activation-aware quantization, CodeQuant2: Enhanced Outlier Mitigation and Adaptive Clustering for Low-Precision LRMs reports: Large reasoning models (LRMs) improve task performance by generating longer intermediate reasoning traces, but this substantially increases inference costs and makes low-precision quantization increasingly important. — [source](http://arxiv.org/abs/2611.09868v1)
-- (0.75) On topic activation-aware quantization, A Landscape from a Polytope: One Million Candidate de Sitter Vacua reports: We construct 1,159,086 candidate de Sitter vacua in compactifications of type IIB string theory, at leading order in the $α'$ and $g_s$ expansions. — [source](http://arxiv.org/abs/2612.06295v1)
-- (0.75) On topic activation-aware quantization, On the Neumann problem for the $k$-Hessian equation in uniformly convex domains reports: In this paper, we solve the Neumann and Robin problems for the $k$-Hessian equation, $3\leq k\leq n-1$, in bounded uniformly convex $C^{2,1}$ domains $Ω$ with $C^{1,1}$ boundary values. — [source](http://arxiv.org/abs/2612.06290v1)
 - (0.71) On topic activation-aware quantization, Text-speech collaboration LLM embedding low-rank adaptation, activation-aware weight quantization and knowledge distillation reports: Large Language Model, or LLM, are enabling more and more real world applications. [restricted: narrower scope within activation-aware quantization (run 2026-09-10)] — [source](https://doi.org/10.1109/CyberC66434.2025.00042)
 - (0.71) On topic activation-aware quantization, MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control reports: Weight decay and explicit weight-norm constraints improve optimizer performance in language model pretraining, yet a unified understanding of why such control helps and how much is needed remains incomplete. — [source](http://arxiv.org/abs/2610.37647v1)
 - (0.71) On topic activation-aware quantization, High-Fidelity Image Matting with Pixel-Space Diffusion Transformers reports: Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. — [source](http://arxiv.org/abs/2611.34929v1)
@@ -172,7 +173,6 @@ Status: **NEW HYPOTHESIS** (149 surviving claims)
 
 ## Open unknowns
 
-- [escape-hatch] On topic activation-aware quantization, Molecular Déjà Vu: Digit-Level Retrieval of Published Values in Frontier Language Models reports: Large language models 
 - [escape-hatch] On topic activation-aware quantization, AAAC: Activation-Aware Adaptive Codebooks for 4-bit LLM Weight Quantization reports: Post-training weight-only quantizat
 - [escape-hatch] On topic activation-aware quantization, IBIB: A Protocol for Measuring Enterprise AI Systems by Serving Route, Not Model Identifier reports: Enterprises deploy 
 - [escape-hatch] On topic activation-aware quantization, A Generalizable Feature Extractor for Alzheimer's-Related Brain MRI Tasks reports: When there is not enough labeled data
@@ -182,3 +182,4 @@ Status: **NEW HYPOTHESIS** (149 surviving claims)
 - [escape-hatch] On topic activation-aware quantization, Pure dephasing destroys two-photon amplitude, not nonlinear phase reports: A two-level emitter chirally coupled to a wav
 - [escape-hatch] On topic activation-aware quantization, G2PTQ: Improving LLM Post-Training Quantization with Generalized Gradient Compensation reports: Post-training quantizati
 - [escape-hatch] On topic activation-aware quantization, SoScale: Second-Order Scale Search for FP4 Quantization reports: Low-bit quantization reduces the memory footprint and i
+- [escape-hatch] On topic activation-aware quantization, A Nonsecular Quantum Master Equation with Detailed Balance and Second-order Error Bound reports: An effective theory of 

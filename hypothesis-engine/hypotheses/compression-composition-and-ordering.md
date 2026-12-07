@@ -1,6 +1,6 @@
 # Hypothesis draft: compression composition and ordering
 
-_Regenerated 2026-12-04T06:41:40+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-07T18:04:07+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic compression composition and ordering, Model Compression with Keras Pruning and Post-Training Quantization reports: This talks about the techniques used to compress a model as well as improve the inference latency: training a baseline model, fine-tuning it with magnitude-based weight pruning to high sparsity, and then exporting a deployment-ready TensorFlow Lite (TFLite) model using post-training quantization (PT
 
-Status: **NEW HYPOTHESIS** (49 surviving claims)
+Status: **NEW HYPOTHESIS** (50 surviving claims)
 
 ## Supporting claims
 
@@ -61,6 +61,7 @@ Status: **NEW HYPOTHESIS** (49 surviving claims)
 - (0.80) On topic compression composition and ordering, Elliptic Sampling: Optimal Interpolant Schedules for Gaussians and Beyond reports: Generative modeling based on stochastic interpolants requires specifying two key choices: an interpolant schedule bridging the initial and target distributions, and an efficient discretization of the resulting probability-flow ODE. — [source](http://arxiv.org/abs/2611.18542v1)
 - (0.75) On topic compression composition and ordering, An Efficient DCT-Based Image Compression System Based on Laplacian Transparent Composite Model reports: (no abstract) — [source](https://doi.org/10.1109/TIP.2014.2383324)
 - (0.75) On topic compression composition and ordering, Prune-then-Quantize or Quantize-then-Prune? Understanding the Impact of Compression Order in Joint Model Compression reports: What happens when multiple compression methods are combined-does the order in which they are applied matter? — [source](https://doi.org/10.48550/arXiv.2603.18426)
+- (0.75) On topic compression composition and ordering, Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders reports: The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. — [source](http://arxiv.org/abs/2612.07965v1)
 
 ## Contradicted/refuted claims
 
