@@ -1,6 +1,6 @@
 # Hypothesis draft: activation-aware quantization
 
-_Regenerated 2026-12-07T18:04:07+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-10T21:46:35+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic activation-aware quantization, Compressive Domains and a Bound for the Number of Components of the Fixed Locus of a Self-Map of the Berkovich Line reports: We introduce the notion of a "compressive domain" for the action of a rational function on the Berkovich projective line over a complete nontrivially-valued algebraically closed nonarchimedean field.
 
-Status: **NEW HYPOTHESIS** (150 surviving claims)
+Status: **NEW HYPOTHESIS** (153 surviving claims)
 
 ## Supporting claims
 
@@ -152,6 +152,8 @@ Status: **NEW HYPOTHESIS** (150 surviving claims)
 - (0.75) On topic activation-aware quantization, Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD? reports: Differentially Private Stochastic Gradient Descent (DP-SGD) is a leading approach for privacy-preserving fine-tuning of large language models (LLMs). — [source](http://arxiv.org/abs/2609.40335v1)
 - (0.75) On topic activation-aware quantization, Geometric Algebra for Neural Networks: A Survey reports: Geometric algebra (GA) unifies geometric primitives and transformations in a single algebraic framework. — [source](http://arxiv.org/abs/2610.30121v1)
 - (0.75) On topic activation-aware quantization, CodeQuant2: Enhanced Outlier Mitigation and Adaptive Clustering for Low-Precision LRMs reports: Large reasoning models (LRMs) improve task performance by generating longer intermediate reasoning traces, but this substantially increases inference costs and makes low-precision quantization increasingly important. — [source](http://arxiv.org/abs/2611.09868v1)
+- (0.75) On topic activation-aware quantization, Backreacted domain-walls in scale-separated AdS vacua reports: We study Einstein-scalar-membrane systems in four-dimensional asymptotically AdS spacetimes. — [source](http://arxiv.org/abs/2612.07967v1)
+- (0.75) On topic activation-aware quantization, Bubble hydrodynamics with a conserved particle number reports: The hydrodynamics of expanding bubbles in first-order phase transitions typically assumes a plasma in chemical equilibrium. — [source](http://arxiv.org/abs/2612.07970v1)
 - (0.71) On topic activation-aware quantization, Text-speech collaboration LLM embedding low-rank adaptation, activation-aware weight quantization and knowledge distillation reports: Large Language Model, or LLM, are enabling more and more real world applications. [restricted: narrower scope within activation-aware quantization (run 2026-09-10)] — [source](https://doi.org/10.1109/CyberC66434.2025.00042)
 - (0.71) On topic activation-aware quantization, MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control reports: Weight decay and explicit weight-norm constraints improve optimizer performance in language model pretraining, yet a unified understanding of why such control helps and how much is needed remains incomplete. — [source](http://arxiv.org/abs/2610.37647v1)
 - (0.71) On topic activation-aware quantization, High-Fidelity Image Matting with Pixel-Space Diffusion Transformers reports: Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. — [source](http://arxiv.org/abs/2611.34929v1)
@@ -162,6 +164,7 @@ Status: **NEW HYPOTHESIS** (150 surviving claims)
 - (0.67) On topic activation-aware quantization, Quantum estimation, channel orders, and private capacity reports: Recent examples have shown that zero private capacity need not imply antidegradability and that two channels with zero private capacity can nevertheless transmit private information together. — [source](http://arxiv.org/abs/2610.03706v1)
 - (0.67) On topic activation-aware quantization, Your Transformer Is Secretly Elastic reports: Scaling up transformers has produced models with broad capabilities, deployed across heterogeneous hardware and fluctuating workloads. — [source](http://arxiv.org/abs/2610.20588v1)
 - (0.67) On topic activation-aware quantization, JVT: Just Video Transformer makes pixel-space video diffusion simple reports: Direct diffusion modeling of high-dimensional raw video data is challenging, and existing pixel-space methods often rely on specialized architectures. — [source](http://arxiv.org/abs/2611.18549v1)
+- (0.67) On topic activation-aware quantization, MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design reports: Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. — [source](http://arxiv.org/abs/2612.15467v1)
 
 ## Contradicted/refuted claims
 

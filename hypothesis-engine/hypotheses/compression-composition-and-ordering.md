@@ -1,6 +1,6 @@
 # Hypothesis draft: compression composition and ordering
 
-_Regenerated 2026-12-07T18:04:07+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-10T21:46:35+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic compression composition and ordering, Model Compression with Keras Pruning and Post-Training Quantization reports: This talks about the techniques used to compress a model as well as improve the inference latency: training a baseline model, fine-tuning it with magnitude-based weight pruning to high sparsity, and then exporting a deployment-ready TensorFlow Lite (TFLite) model using post-training quantization (PT
 
-Status: **NEW HYPOTHESIS** (50 surviving claims)
+Status: **NEW HYPOTHESIS** (52 surviving claims)
 
 ## Supporting claims
 
@@ -47,6 +47,7 @@ Status: **NEW HYPOTHESIS** (50 surviving claims)
 - (0.83) On topic compression composition and ordering, Tracking turbulence for wind-driven halo removal using MagAO-X pyramid wavefront sensor images reports: The wind-driven halo (WDH) is a persistent, low spatial frequency noise artifact that arises due to the servo-lag error inherent to all adaptive optics (AO) instruments. — [source](http://arxiv.org/abs/2611.06873v1)
 - (0.83) On topic compression composition and ordering, Measuring Robustness and Efficiency in a Connectome-Constrained Fly Visual System Model: Linking an Adversarial and a Perceptual Illusion reports: Biological visual systems compute reliably under tight metabolic and wiring constraints, whereas artificial vision systems consume far more energy and can be sensitive to adversarial perturbations. — [source](http://arxiv.org/abs/2611.14498v1)
 - (0.83) On topic compression composition and ordering, Bayesian inverse problems and epidemic-threshold uncertainty for a heterogeneous SIS reaction-diffusion model reports: We study Bayesian inference of persistence from early observations of a heterogeneous susceptible--infected--susceptible (SIS) reaction--diffusion model with standard incidence. — [source](http://arxiv.org/abs/2611.14468v1)
+- (0.83) On topic compression composition and ordering, Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders reports: The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. — [source](http://arxiv.org/abs/2612.07965v1)
 - (0.82) On topic compression composition and ordering, When Does Model Compression Pay Off on a CPU? A Controlled Study of Quantization, Pruning and Distillation for Text Classification reports: Compression choices for CPU inference are often made from one benchmark run that reports one accuracy and one latency number per technique. — [source](https://doi.org/10.2139/ssrn.7508159)
 - (0.80) On topic compression composition and ordering, A tension–compression asymmetric constitutive model for foam cores: FE implementation and experimental validation reports: (no abstract) — [source](https://doi.org/10.1016/j.compstruct.2026.120570)
 - (0.80) On topic compression composition and ordering, Analytical model for CFRP confined masonry columns subjected to monotonic and cyclic compression reports: (no abstract) — [source](https://doi.org/10.1016/j.compstruct.2022.115696)
@@ -61,7 +62,8 @@ Status: **NEW HYPOTHESIS** (50 surviving claims)
 - (0.80) On topic compression composition and ordering, Elliptic Sampling: Optimal Interpolant Schedules for Gaussians and Beyond reports: Generative modeling based on stochastic interpolants requires specifying two key choices: an interpolant schedule bridging the initial and target distributions, and an efficient discretization of the resulting probability-flow ODE. — [source](http://arxiv.org/abs/2611.18542v1)
 - (0.75) On topic compression composition and ordering, An Efficient DCT-Based Image Compression System Based on Laplacian Transparent Composite Model reports: (no abstract) — [source](https://doi.org/10.1109/TIP.2014.2383324)
 - (0.75) On topic compression composition and ordering, Prune-then-Quantize or Quantize-then-Prune? Understanding the Impact of Compression Order in Joint Model Compression reports: What happens when multiple compression methods are combined-does the order in which they are applied matter? — [source](https://doi.org/10.48550/arXiv.2603.18426)
-- (0.75) On topic compression composition and ordering, Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders reports: The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. — [source](http://arxiv.org/abs/2612.07965v1)
+- (0.75) On topic compression composition and ordering, AOPSI: Assisted On-Policy Self-Improvement for World Action Models reports: Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. — [source](http://arxiv.org/abs/2612.07980v1)
+- (0.67) On topic compression composition and ordering, Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use reports: Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. — [source](http://arxiv.org/abs/2612.15470v1)
 
 ## Contradicted/refuted claims
 
