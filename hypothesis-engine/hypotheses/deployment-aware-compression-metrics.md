@@ -1,6 +1,6 @@
 # Hypothesis draft: deployment-aware compression metrics
 
-_Regenerated 2026-12-10T21:46:35+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-15T00:07:36+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -37,7 +37,6 @@ Status: **NEW HYPOTHESIS** (12 surviving claims)
 
 ## Open unknowns
 
-- [escape-hatch] On topic deployment-aware compression metrics, On-Device Large Language Models for Mobile Applications: A Systematic Survey of Compression, Runtime Efficiency, 
 - [escape-hatch] On topic deployment-aware compression metrics, DevOps-Aware Model Evaluation: Simulating Latency-Accuracy Trade-Offs in ML Pipelines reports: An extensive machi
 - [escape-hatch] On topic deployment-aware compression metrics, Auxiliary-predicted Compress Memory Model (ApCM Model): A Neural Memory Storage Model Based on Invertible Compres
 - [escape-hatch] On topic deployment-aware compression metrics, Quantized Can Still Be Calibrated: A Unified Framework to Calibration in Quantized Large Language Models reports:
@@ -47,3 +46,4 @@ Status: **NEW HYPOTHESIS** (12 surviving claims)
 - [escape-hatch] On topic deployment-aware compression metrics, Impact of Joint Heat and Memory Constraints of Mobile Device in Edge-Assisted On-Device Artificial Intelligence r
 - [escape-hatch] On topic deployment-aware compression metrics, Optimizing Latency–Accuracy Pareto Trade-offs in ColPali-Based Multimodal Retrieval-Augmented Generation reports:
 - [escape-hatch] On topic deployment-aware compression metrics, Edge Intelligence: A Review of Deep Neural Network Inference in Resource-Limited Environments reports: Deploying 
+- [escape-hatch] On topic deployment-aware compression metrics, Calibration Budgets and Preprocessing Sensitivity in Cycloidal Transmission Error Models reports: Calibration of 

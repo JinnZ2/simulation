@@ -1,6 +1,6 @@
 # Hypothesis draft: representation geometry under compression
 
-_Regenerated 2026-12-10T21:46:35+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-15T00:07:36+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 

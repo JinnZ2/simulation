@@ -1,36 +1,36 @@
 # Hypothesis engine run report
 
-Run at: 2026-12-10T21:46:35+00:00
+Run at: 2026-12-15T00:07:36+00:00
 
 ## Stage counts
 
 - **topics**: 8
-- **raw_findings**: 175
-- **new_findings**: 30
-- **duplicates_skipped**: 145
-- **claims_staked**: 30
+- **raw_findings**: 160
+- **new_findings**: 33
+- **duplicates_skipped**: 127
+- **claims_staked**: 33
 - **routed_to_unknown**: 0
-- **test_pass**: 136
-- **test_fail**: 27
-- **test_untested**: 167
-- **modify_reformulated**: 8
-- **modify_escape_hatched**: 4
+- **test_pass**: 187
+- **test_fail**: 36
+- **test_untested**: 169
+- **modify_reformulated**: 12
+- **modify_escape_hatched**: 2
 - **hidden_variable_suggestions**: []
 - **hypothesis_files**: 8
-- **new_hypotheses**: ['representation geometry under compression', 'hidden variable detection / causal discovery from residuals', 'structured sparsity and hardware-matched pruning', 'compression composition and ordering', 'deployment-aware compression metrics', 'activation-aware quantization', 'calibration and falsifiability of LLM agents', 'world models and curiosity-driven learning']
-- **total_claims_in_tree**: 1015
+- **new_hypotheses**: ['compression composition and ordering', 'calibration and falsifiability of LLM agents', 'representation geometry under compression', 'hidden variable detection / causal discovery from residuals', 'world models and curiosity-driven learning', 'structured sparsity and hardware-matched pruning', 'activation-aware quantization', 'deployment-aware compression metrics']
+- **total_claims_in_tree**: 1046
 
 ## New hypotheses
 NEW HYPOTHESIS
 
+- compression composition and ordering
+- calibration and falsifiability of LLM agents
 - representation geometry under compression
 - hidden variable detection / causal discovery from residuals
-- structured sparsity and hardware-matched pruning
-- compression composition and ordering
-- deployment-aware compression metrics
-- activation-aware quantization
-- calibration and falsifiability of LLM agents
 - world models and curiosity-driven learning
+- structured sparsity and hardware-matched pruning
+- activation-aware quantization
+- deployment-aware compression metrics
 
 ## Top hidden-variable suspects
 

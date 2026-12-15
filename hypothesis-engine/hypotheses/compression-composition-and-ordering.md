@@ -1,6 +1,6 @@
 # Hypothesis draft: compression composition and ordering
 
-_Regenerated 2026-12-10T21:46:35+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-15T00:07:36+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -60,9 +60,9 @@ Status: **NEW HYPOTHESIS** (52 surviving claims)
 - (0.80) On topic compression composition and ordering, Optimal Decay Exponents for Fractional Burgers Rarefaction Waves reports: We establish decay estimates toward rarefaction waves for the one-dimensional fractional Burgers equation when the order of dissipation lies between one and two. — [source](http://arxiv.org/abs/2610.42125v1)
 - (0.80) On topic compression composition and ordering, Functional Tensor Trains for High-Order Greeks and Exposure Tails of Multi-Asset Structured Products reports: Risk management of worst-of autocallables needs price sensitivities (Greeks) up to third order and the potential future exposure, a tail quantile of the note's future value. — [source](http://arxiv.org/abs/2610.42119v1)
 - (0.80) On topic compression composition and ordering, Elliptic Sampling: Optimal Interpolant Schedules for Gaussians and Beyond reports: Generative modeling based on stochastic interpolants requires specifying two key choices: an interpolant schedule bridging the initial and target distributions, and an efficient discretization of the resulting probability-flow ODE. — [source](http://arxiv.org/abs/2611.18542v1)
+- (0.80) On topic compression composition and ordering, AOPSI: Assisted On-Policy Self-Improvement for World Action Models reports: Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. — [source](http://arxiv.org/abs/2612.07980v1)
 - (0.75) On topic compression composition and ordering, An Efficient DCT-Based Image Compression System Based on Laplacian Transparent Composite Model reports: (no abstract) — [source](https://doi.org/10.1109/TIP.2014.2383324)
 - (0.75) On topic compression composition and ordering, Prune-then-Quantize or Quantize-then-Prune? Understanding the Impact of Compression Order in Joint Model Compression reports: What happens when multiple compression methods are combined-does the order in which they are applied matter? — [source](https://doi.org/10.48550/arXiv.2603.18426)
-- (0.75) On topic compression composition and ordering, AOPSI: Assisted On-Policy Self-Improvement for World Action Models reports: Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. — [source](http://arxiv.org/abs/2612.07980v1)
 - (0.67) On topic compression composition and ordering, Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use reports: Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. — [source](http://arxiv.org/abs/2612.15470v1)
 
 ## Contradicted/refuted claims

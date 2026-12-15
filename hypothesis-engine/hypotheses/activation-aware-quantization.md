@@ -1,6 +1,6 @@
 # Hypothesis draft: activation-aware quantization
 
-_Regenerated 2026-12-10T21:46:35+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-15T00:07:36+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic activation-aware quantization, Compressive Domains and a Bound for the Number of Components of the Fixed Locus of a Self-Map of the Berkovich Line reports: We introduce the notion of a "compressive domain" for the action of a rational function on the Berkovich projective line over a complete nontrivially-valued algebraically closed nonarchimedean field.
 
-Status: **NEW HYPOTHESIS** (153 surviving claims)
+Status: **NEW HYPOTHESIS** (157 surviving claims)
 
 ## Supporting claims
 
@@ -147,13 +147,17 @@ Status: **NEW HYPOTHESIS** (153 surviving claims)
 - (0.80) On topic activation-aware quantization, An algebraic quantization of gravity from the null cone reports: We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. — [source](http://arxiv.org/abs/2611.34924v1)
 - (0.80) On topic activation-aware quantization, $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents reports: Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. — [source](http://arxiv.org/abs/2611.34920v1)
 - (0.80) On topic activation-aware quantization, DexNDF: Object-Aware Geometric Dexterous Hand Priors reports: Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. — [source](http://arxiv.org/abs/2612.06306v1)
+- (0.80) On topic activation-aware quantization, Backreacted domain-walls in scale-separated AdS vacua reports: We study Einstein-scalar-membrane systems in four-dimensional asymptotically AdS spacetimes. — [source](http://arxiv.org/abs/2612.07967v1)
 - (0.80) On topic activation-aware quantization, The number of labeled partial orders and topologies on 20 points reports: The number of labeled partial orders, or equivalently labeled $T_0$ topologies, on a set of twenty points is $P(20)=2318349898859360533546006682188851320190219$. — [source](http://arxiv.org/abs/2612.07927v1)
+- (0.80) On topic activation-aware quantization, Bubble hydrodynamics with a conserved particle number reports: The hydrodynamics of expanding bubbles in first-order phase transitions typically assumes a plasma in chemical equilibrium. — [source](http://arxiv.org/abs/2612.07970v1)
 - (0.78) On topic activation-aware quantization, Model Carving: Training Transformers That Optimize Their Own Topology reports: Machine learning has largely kept separate the choice of architecture and the process of training. — [source](http://arxiv.org/abs/2611.27962v1)
 - (0.75) On topic activation-aware quantization, Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD? reports: Differentially Private Stochastic Gradient Descent (DP-SGD) is a leading approach for privacy-preserving fine-tuning of large language models (LLMs). — [source](http://arxiv.org/abs/2609.40335v1)
 - (0.75) On topic activation-aware quantization, Geometric Algebra for Neural Networks: A Survey reports: Geometric algebra (GA) unifies geometric primitives and transformations in a single algebraic framework. — [source](http://arxiv.org/abs/2610.30121v1)
 - (0.75) On topic activation-aware quantization, CodeQuant2: Enhanced Outlier Mitigation and Adaptive Clustering for Low-Precision LRMs reports: Large reasoning models (LRMs) improve task performance by generating longer intermediate reasoning traces, but this substantially increases inference costs and makes low-precision quantization increasingly important. — [source](http://arxiv.org/abs/2611.09868v1)
-- (0.75) On topic activation-aware quantization, Backreacted domain-walls in scale-separated AdS vacua reports: We study Einstein-scalar-membrane systems in four-dimensional asymptotically AdS spacetimes. — [source](http://arxiv.org/abs/2612.07967v1)
-- (0.75) On topic activation-aware quantization, Bubble hydrodynamics with a conserved particle number reports: The hydrodynamics of expanding bubbles in first-order phase transitions typically assumes a plasma in chemical equilibrium. — [source](http://arxiv.org/abs/2612.07970v1)
+- (0.75) On topic activation-aware quantization, Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information reports: We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. [restricted: narrower scope within activation-aware quantization (run 2026-12-07)] — [source](http://arxiv.org/abs/2612.06305v1)
+- (0.75) On topic activation-aware quantization, One Motion--Staticity Sphere: Proper Time as a Conditional Mass Response, large real forms and their Gauss--Bonnet closure, oriented planes for spin, response geometry without symmetry, and the limits of mass clocks reports: The motion-staticity relation $|\mathbf D|^2+S^2=1$, with $\mathbf D=\mathbf v/c$ and $S=dτ/dt$, places a massive carrier on a unit sphere whose poles are rest and light. — [source](http://arxiv.org/abs/2612.15474v1)
+- (0.75) On topic activation-aware quantization, Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models reports: Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. — [source](http://arxiv.org/abs/2612.19017v1)
+- (0.75) On topic activation-aware quantization, Additive Combinatorics and Quantum Information Theory reports: In recent years, deep connections have emerged between quantum information theory and additive combinatorics, yielding new algorithms and mathematical insights in both fields. — [source](http://arxiv.org/abs/2612.18993v1)
 - (0.71) On topic activation-aware quantization, Text-speech collaboration LLM embedding low-rank adaptation, activation-aware weight quantization and knowledge distillation reports: Large Language Model, or LLM, are enabling more and more real world applications. [restricted: narrower scope within activation-aware quantization (run 2026-09-10)] — [source](https://doi.org/10.1109/CyberC66434.2025.00042)
 - (0.71) On topic activation-aware quantization, MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control reports: Weight decay and explicit weight-norm constraints improve optimizer performance in language model pretraining, yet a unified understanding of why such control helps and how much is needed remains incomplete. — [source](http://arxiv.org/abs/2610.37647v1)
 - (0.71) On topic activation-aware quantization, High-Fidelity Image Matting with Pixel-Space Diffusion Transformers reports: Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. — [source](http://arxiv.org/abs/2611.34929v1)

@@ -461,3 +461,15 @@
 {"id": "870b0a3ce12549e5949f47cc", "count": 3, "condition": "narrower scope within deployment-aware compression metrics (run 2026-12-10)", "at": "2026-12-10T21:46:35+00:00"}
 {"id": "e8091569a10ec0eed769d0d9", "count": 1, "condition": "narrower scope within activation-aware quantization (run 2026-12-10)", "at": "2026-12-10T21:46:35+00:00"}
 {"id": "0c4f58248fc9707f1d79db5e", "count": 1, "condition": "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-10)", "at": "2026-12-10T21:46:35+00:00"}
+{"id": "63391826ebceedc862eca50f", "count": 3, "condition": "narrower scope within hidden variable detection / causal discovery from residuals (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "8c320b773d1388eef193eb36", "count": 3, "condition": "narrower scope within deployment-aware compression metrics (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "1aa4f983404398b8f1d677b4", "count": 1, "condition": "narrower scope within activation-aware quantization (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "86db0316966d634fb8aa3e16", "count": 1, "condition": "narrower scope within activation-aware quantization (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "43b82f2c760f73f995877f1a", "count": 1, "condition": "narrower scope within activation-aware quantization (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "7a145499ae61c4ccffcf041a", "count": 1, "condition": "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "944cf2626a1d484aa9b90aad", "count": 1, "condition": "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "c4b0aea7df825b95a1abc171", "count": 1, "condition": "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "471937274b1fe4c9c9d03289", "count": 1, "condition": "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "b5b01c24d909e37e6afb5b78", "count": 1, "condition": "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "ad03c548dd885c150b29853f", "count": 1, "condition": "narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}
+{"id": "6f991a3a1512f9e4e2ab616d", "count": 1, "condition": "narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-15)", "at": "2026-12-15T00:07:36+00:00"}

@@ -443,8 +443,8 @@
     {
       "text": "On topic hidden variable detection / causal discovery from residuals, Mixed identities for simple locally finite groups reports: A mixed identity of a group is a nontrivial word with constants that vanishes under every substitution of its variables.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.5,
-      "passed": 0,
+      "confidence": 0.6666666666666666,
+      "passed": 1,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -456,7 +456,7 @@
       "id": "32175d0ae531101042b997e8",
       "source_url": "http://arxiv.org/abs/2608.14537v1",
       "status_override": "",
-      "beta_confidence": 0.5,
+      "beta_confidence": 0.6666666666666666,
       "status": "active"
     },
     {
@@ -2509,8 +2509,8 @@
     {
       "text": "On topic compression composition and ordering, Hypothesis testing between quantum ensembles reports: Quantum state ensembles are important in quantum information processing.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.5,
-      "passed": 0,
+      "confidence": 0.6666666666666666,
+      "passed": 1,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -2522,7 +2522,7 @@
       "id": "3e1a96b9fd31748e79d94d56",
       "source_url": "http://arxiv.org/abs/2608.21321v1",
       "status_override": "",
-      "beta_confidence": 0.5,
+      "beta_confidence": 0.6666666666666666,
       "status": "active"
     },
     {
@@ -10622,8 +10622,8 @@
     {
       "text": "On topic compression composition and ordering, Ionic switching between supermagnetic states reports: Supermagnetic states are typically set during synthesis.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.5,
-      "passed": 0,
+      "confidence": 0.6666666666666666,
+      "passed": 1,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -10635,7 +10635,7 @@
       "id": "c466aaa5d63d4a3fa5c2277a",
       "source_url": "http://arxiv.org/abs/2610.23829v1",
       "status_override": "",
-      "beta_confidence": 0.5,
+      "beta_confidence": 0.6666666666666666,
       "status": "active"
     },
     {
@@ -16743,29 +16743,6 @@
       "status": "survived"
     },
     {
-      "text": "On topic hidden variable detection / causal discovery from residuals, DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses reports: Synthesizing diverse dexterous manipulation policies is challenging: existing simulation-based approaches rely on human demonstrations which are difficult to scale, or use generic reward functions, which provide limited control over the hand-object interactions. [restricted: narrower scope within hidden variable detection / causal discovery from residuals (run 2026-11-30)] [restricted: narrower scope within hidden variable detection / causal discovery from residuals (run 2026-12-07)]",
-      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.3333333333333333,
-      "passed": 0,
-      "failed": 1,
-      "logical_form": "",
-      "scope": {
-        "topic": "hidden variable detection / causal discovery from residuals",
-        "source": "arxiv",
-        "restrictions": [
-          "narrower scope within hidden variable detection / causal discovery from residuals (run 2026-11-30)",
-          "narrower scope within hidden variable detection / causal discovery from residuals (run 2026-12-07)"
-        ]
-      },
-      "reference_class": "hidden variable detection / causal discovery from residuals / arxiv findings",
-      "reformulation_count": 2,
-      "id": "63391826ebceedc862eca50f",
-      "source_url": "http://arxiv.org/abs/2611.34936v1",
-      "status_override": "",
-      "beta_confidence": 0.3333333333333333,
-      "status": "active"
-    },
-    {
       "text": "On topic hidden variable detection / causal discovery from residuals, Magnons in solids with correlated atomic and nanoscale disorder reports: Atomic defects and disorder affect both the microscopic magnon excitations and the macroscopic physical properties of real-world magnetic materials.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
       "confidence": 0.8,
@@ -17171,29 +17148,6 @@
       "status": "survived"
     },
     {
-      "text": "On topic deployment-aware compression metrics, Calibration Budgets and Preprocessing Sensitivity in Cycloidal Transmission Error Models reports: Calibration of cycloidal reducer transmission error models requires measurements across load, speed and temperature. [restricted: narrower scope within deployment-aware compression metrics (run 2026-11-30)] [restricted: narrower scope within deployment-aware compression metrics (run 2026-12-07)]",
-      "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
-      "confidence": 0.6,
-      "passed": 2,
-      "failed": 1,
-      "logical_form": "abs_diff_lt",
-      "scope": {
-        "topic": "deployment-aware compression metrics",
-        "source": "crossref",
-        "restrictions": [
-          "narrower scope within deployment-aware compression metrics (run 2026-11-30)",
-          "narrower scope within deployment-aware compression metrics (run 2026-12-07)"
-        ]
-      },
-      "reference_class": "deployment-aware compression metrics / crossref findings",
-      "reformulation_count": 2,
-      "id": "8c320b773d1388eef193eb36",
-      "source_url": "https://doi.org/10.20944/preprints202611.2349.v1",
-      "status_override": "",
-      "beta_confidence": 0.6,
-      "status": "active"
-    },
-    {
       "text": "On topic calibration and falsifiability of LLM agents, New Axion-Induced Effects in Mechanical Quantum Sensors reports: Axions and axion-like particles (ALPs) are well-motivated dark matter candidates which generically couple to CP-odd fermion spin and gauge field Lagrangian terms.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
       "confidence": 0.6666666666666666,
@@ -17310,9 +17264,9 @@
     {
       "text": "On topic calibration and falsifiability of LLM agents, Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation reports: Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay. [restricted: narrower scope within calibration and falsifiability of LLM agents (run 2026-12-04)] [restricted: narrower scope within calibration and falsifiability of LLM agents (run 2026-12-10)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.5,
+      "confidence": 0.3333333333333333,
       "passed": 0,
-      "failed": 0,
+      "failed": 1,
       "logical_form": "",
       "scope": {
         "topic": "calibration and falsifiability of LLM agents",
@@ -17327,7 +17281,7 @@
       "id": "fa0b605d51ec5dc1941c25e8",
       "source_url": "http://arxiv.org/abs/2611.37881v1",
       "status_override": "",
-      "beta_confidence": 0.5,
+      "beta_confidence": 0.3333333333333333,
       "status": "active"
     },
     {
@@ -17428,8 +17382,8 @@
     {
       "text": "On topic world models and curiosity-driven learning, TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks reports: Anticipating how objects move is a fundamental capability of visual intelligence. [restricted: narrower scope within world models and curiosity-driven learning (run 2026-12-04)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -17444,8 +17398,8 @@
       "id": "9a7e26043128ec8e4718953b",
       "source_url": "http://arxiv.org/abs/2611.37954v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic world models and curiosity-driven learning, Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes reports: Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction.",
@@ -17526,8 +17480,8 @@
     {
       "text": "On topic structured sparsity and hardware-matched pruning, A counterexample to the conjecture on single-chain Newton polytopes of Postnikov-Stanley polynomials reports: The Postnikov-Stanley polynomial $D_u^w$ of two permutations $u \\le w$ in the Bruhat order on $S_n$ is a weighted sum over the saturated chains from $u$ to $w$; it has a single-chain Newton polytope (SCNP) if one chain already yields all of its monomials. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-04)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -17542,8 +17496,8 @@
       "id": "389df96706fd82b4bd3bc3e1",
       "source_url": "http://arxiv.org/abs/2611.37903v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic structured sparsity and hardware-matched pruning, How the nonequilibrium initial stages influence medium-induced radiation reports: We compute the energy loss and gluon radiation spectrum of an energetic parton traversing a nonequilibrium QCD plasma.",
@@ -17567,8 +17521,8 @@
     {
       "text": "On topic structured sparsity and hardware-matched pruning, Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding reports: Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-04)]",
       "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "abs_diff_lt",
       "scope": {
@@ -17583,8 +17537,8 @@
       "id": "f677aef50d2bf2f534c2c6f9",
       "source_url": "http://arxiv.org/abs/2611.37943v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic compression composition and ordering, Secret key cannot be repeated through jointly undistillable states reports: We prove that, under a joint-undistillability condition, it is impossible to approximate even a single private bit arbitrarily well from any number of copies of a pair of finite-dimensional link states.",
@@ -18013,8 +17967,8 @@
     {
       "text": "On topic activation-aware quantization, Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information reports: We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. [restricted: narrower scope within activation-aware quantization (run 2026-12-07)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.6666666666666666,
-      "passed": 1,
+      "confidence": 0.75,
+      "passed": 2,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18029,7 +17983,7 @@
       "id": "fcab7f2a8ce2cb419d6b15ad",
       "source_url": "http://arxiv.org/abs/2612.06305v1",
       "status_override": "",
-      "beta_confidence": 0.6666666666666666,
+      "beta_confidence": 0.75,
       "status": "active"
     },
     {
@@ -18133,8 +18087,8 @@
     {
       "text": "On topic structured sparsity and hardware-matched pruning, Algorithms and Lower Bounds for Online Demand Strip Packing reports: In online demand strip packing, each arriving job has a duration and a positive demand and must immediately receive an irrevocable interval within a common time horizon. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-07)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.6666666666666666,
-      "passed": 1,
+      "confidence": 0.75,
+      "passed": 2,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18149,7 +18103,7 @@
       "id": "5c060952ddbaac380273d8ef",
       "source_url": "http://arxiv.org/abs/2612.06240v1",
       "status_override": "",
-      "beta_confidence": 0.6666666666666666,
+      "beta_confidence": 0.75,
       "status": "active"
     },
     {
@@ -18193,9 +18147,9 @@
     {
       "text": "On topic structured sparsity and hardware-matched pruning, MINDI: The Missing Instance Dimension in Visual Foundation Models reports: Modern visual foundation models have demonstrated remarkable semantic representation capabilities. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-04)] [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-10)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.5,
-      "passed": 0,
-      "failed": 0,
+      "confidence": 0.6,
+      "passed": 2,
+      "failed": 1,
       "logical_form": "",
       "scope": {
         "topic": "structured sparsity and hardware-matched pruning",
@@ -18210,7 +18164,7 @@
       "id": "2224aba839b18004e30ab3c9",
       "source_url": "http://arxiv.org/abs/2612.06304v1",
       "status_override": "",
-      "beta_confidence": 0.5,
+      "beta_confidence": 0.6,
       "status": "active"
     },
     {
@@ -18292,8 +18246,8 @@
     {
       "text": "On topic calibration and falsifiability of LLM agents, StereoViT: Stereo Vision Transformer for Robust Robot Manipulation reports: Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB.",
       "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "abs_diff_lt",
       "scope": {
@@ -18305,8 +18259,8 @@
       "id": "5ea5e9a31648e50dbc3b8746",
       "source_url": "http://arxiv.org/abs/2612.07985v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic calibration and falsifiability of LLM agents, Predicting Final Model Behavior with Function Coordinates is Feasible reports: Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining.",
@@ -18330,8 +18284,8 @@
     {
       "text": "On topic calibration and falsifiability of LLM agents, ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction reports: Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings.",
       "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "abs_diff_lt",
       "scope": {
@@ -18343,14 +18297,14 @@
       "id": "3b301bbfa913b73a7e885aef",
       "source_url": "http://arxiv.org/abs/2612.07983v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic calibration and falsifiability of LLM agents, Testing the Limits of Neutrino-Assisted Early Dark Energy reports: The Hubble tension may point to new physics around matter-radiation equality.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18362,8 +18316,8 @@
       "id": "22d1170097ebfbae6263797c",
       "source_url": "http://arxiv.org/abs/2612.07982v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic calibration and falsifiability of LLM agents, PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding reports: Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times.",
@@ -18387,8 +18341,8 @@
     {
       "text": "On topic calibration and falsifiability of LLM agents, To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation reports: An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target?",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18400,8 +18354,8 @@
       "id": "f4ca9fe979a6d1d2e3fc9c20",
       "source_url": "http://arxiv.org/abs/2612.07968v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic calibration and falsifiability of LLM agents, UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization reports: We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena.",
@@ -18615,8 +18569,8 @@
     {
       "text": "On topic hidden variable detection / causal discovery from residuals, Integrable Landau--Zener Hamiltonians of Majorana fermions reports: We introduce a family of $N$ explicitly time-dependent integrable multistate Landau--Zener (MLZ) Hamiltonians, $H_1,\\ldots,H_N$.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18628,8 +18582,8 @@
       "id": "10f652432dad2b8e9c109943",
       "source_url": "http://arxiv.org/abs/2612.07973v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic world models and curiosity-driven learning, Re-Aim: Correcting Trajectory Drift in Frozen Video World Models reports: Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones.",
@@ -18653,8 +18607,8 @@
     {
       "text": "On topic world models and curiosity-driven learning, Tensor diagrams and Ward identities in unitary matrix models reports: We present a detailed study of correlation functions in unitary matrix models with Itzykson-Zuber (IZ) and Brezin-Gross-Witten (BGW) measures.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18666,14 +18620,14 @@
       "id": "cbc67325e7b777f2524a36cb",
       "source_url": "http://arxiv.org/abs/2612.07961v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic world models and curiosity-driven learning, Shoal: Hundreds of docked ligands per second on a single GPU reports: Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18685,14 +18639,14 @@
       "id": "ac9d0158abe83bbf5a70a844",
       "source_url": "http://arxiv.org/abs/2612.07960v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic world models and curiosity-driven learning, Gaia DR4 excludes co-periodic companions as the cause of red-giant long secondary periods reports: Roughly one-third of luminous red giants exhibit slow brightness and radial-velocity cycles termed long secondary periods (LSPs), debated for decades between orbiting dusty companions and intrinsic stellar oscillations.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18704,14 +18658,14 @@
       "id": "63237c26396737cb5da58c44",
       "source_url": "http://arxiv.org/abs/2612.07955v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic world models and curiosity-driven learning, Toward turbulence closure without Reynolds decomposition: momentum transport by vortical disturbances in plane Couette flow reports: Can a velocity field built from vortical elements reproduce the mean profile and drag of turbulent plane Couette flow?",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18723,14 +18677,14 @@
       "id": "91b110f90a1fcb961a877d03",
       "source_url": "http://arxiv.org/abs/2612.07947v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic world models and curiosity-driven learning, Curiosity-Driven Exploration Discovers Diverse Proteinâ€“Ligand Interaction Profiles Across Protein Families reports: Drug discovery campaigns typically optimize binding affinity, converging on narrow chemical series that explore only one binding mode.",
       "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "abs_diff_lt",
       "scope": {
@@ -18742,8 +18696,8 @@
       "id": "d1496fd23b6b291f775104fd",
       "source_url": "https://doi.org/10.1162/isal.a.972",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic world models and curiosity-driven learning, Curiosity-driven Exploration for Mapless Navigation with Deep Reinforcement Learning reports: This paper investigates exploration strategies of Deep Reinforcement Learning (DRL) methods to learn navigation policies for mobile robots.",
@@ -18767,8 +18721,8 @@
     {
       "text": "On topic activation-aware quantization, Backreacted domain-walls in scale-separated AdS vacua reports: We study Einstein-scalar-membrane systems in four-dimensional asymptotically AdS spacetimes.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18780,8 +18734,8 @@
       "id": "35b966522935a0d4b9896810",
       "source_url": "http://arxiv.org/abs/2612.07967v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic activation-aware quantization, The number of labeled partial orders and topologies on 20 points reports: The number of labeled partial orders, or equivalently labeled $T_0$ topologies, on a set of twenty points is $P(20)=2318349898859360533546006682188851320190219$.",
@@ -18805,8 +18759,8 @@
     {
       "text": "On topic activation-aware quantization, Bubble hydrodynamics with a conserved particle number reports: The hydrodynamics of expanding bubbles in first-order phase transitions typically assumes a plasma in chemical equilibrium.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18818,14 +18772,14 @@
       "id": "0ff2c3adfbd9f752c72fead6",
       "source_url": "http://arxiv.org/abs/2612.07970v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic activation-aware quantization, Manifold-Weighted Neural Networks reports: We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. [restricted: narrower scope within activation-aware quantization (run 2026-12-10)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.5,
-      "passed": 0,
+      "confidence": 0.6666666666666666,
+      "passed": 1,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18840,14 +18794,14 @@
       "id": "e8091569a10ec0eed769d0d9",
       "source_url": "http://arxiv.org/abs/2612.07950v1",
       "status_override": "",
-      "beta_confidence": 0.5,
+      "beta_confidence": 0.6666666666666666,
       "status": "active"
     },
     {
       "text": "On topic structured sparsity and hardware-matched pruning, Transverse momentum dependent distributions: phenomenology reports: This chapter reviews the present status of the phenomenology of transverse momentum dependent parton distribution and fragmentation functions (TMD PDFs and FFs), emphasizing their role in uncovering the three-dimensional momentum structure of hadrons in Quantum Chromodynamics (QCD).",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18859,8 +18813,8 @@
       "id": "489550fe6ec6ee7da1dfd2df",
       "source_url": "http://arxiv.org/abs/2612.07954v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic structured sparsity and hardware-matched pruning, Restricted sums in the prime affine plane and rank-two Property D reports: We prove Gao's rank-two Property D conjecture for every $n\\ge2$.",
@@ -18884,8 +18838,8 @@
     {
       "text": "On topic structured sparsity and hardware-matched pruning, BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment reports: Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18897,15 +18851,15 @@
       "id": "80b3a21be88c5ae55e49865d",
       "source_url": "http://arxiv.org/abs/2612.07929v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic structured sparsity and hardware-matched pruning, From Multi-Domain to Canted Single-Domain States for Efficient GHz Operation: Exchange Bias in Magnetoelectric Antennas reports: Magnetoelectric (ME) antennas radiate at acoustic rather than electromagnetic resonance, which shrinks them by up to five orders of magnitude, yet their coupling, quality factor and gain have improved only incrementally.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
-      "failed": 0,
+      "confidence": 0.6666666666666666,
+      "passed": 3,
+      "failed": 1,
       "logical_form": "",
       "scope": {
         "topic": "structured sparsity and hardware-matched pruning",
@@ -18916,14 +18870,14 @@
       "id": "b1eb355baa3cb18380436a5a",
       "source_url": "http://arxiv.org/abs/2612.07911v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.6666666666666666,
+      "status": "survived"
     },
     {
       "text": "On topic structured sparsity and hardware-matched pruning, Asymptotic Stability of Stationary Solutions of a Drift-Diffusion System for Electrical Discharge in MEMS Micro-Gaps reports: We study the stability of steady states of a drift-diffusion-Poisson model for electrical discharge in MEMS micro-gaps, with Townsend ionisation and attachment.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18935,14 +18889,14 @@
       "id": "b68ed0ab340d37678f43ae7d",
       "source_url": "http://arxiv.org/abs/2612.07893v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic structured sparsity and hardware-matched pruning, A Simple World Action Model reports: World action models (WAMs) use visual world modeling to guide action prediction from current observations. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-07)]",
       "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8333333333333334,
+      "passed": 4,
       "failed": 0,
       "logical_form": "abs_diff_lt",
       "scope": {
@@ -18957,14 +18911,14 @@
       "id": "10950f016519a7d832a0d877",
       "source_url": "http://arxiv.org/abs/2612.07966v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8333333333333334,
+      "status": "survived"
     },
     {
       "text": "On topic structured sparsity and hardware-matched pruning, Sharp exhaustive Lipschitz stability for a linearized Calderón problem reports: We prove sharp Lipschitz stability for a two-dimensional linearized Calderón problem at the unit conductivity, with the Neumann-to-Dirichlet data measured in the Hilbert-Schmidt norm.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18976,14 +18930,14 @@
       "id": "050a07f2b8ea09bb80d13574",
       "source_url": "http://arxiv.org/abs/2612.07951v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic structured sparsity and hardware-matched pruning, CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights reports: Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -18995,8 +18949,8 @@
       "id": "cc7196121ce7161f4fee307e",
       "source_url": "http://arxiv.org/abs/2612.07945v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic compression composition and ordering, Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites reports: Altermagnetism combines compensated magnetization with momentum-dependent spin splitting.",
@@ -19020,8 +18974,8 @@
     {
       "text": "On topic compression composition and ordering, AOPSI: Assisted On-Policy Self-Improvement for World Action Models reports: Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8,
+      "passed": 3,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -19033,8 +18987,8 @@
       "id": "12a27c02097e9f450d4d273e",
       "source_url": "http://arxiv.org/abs/2612.07980v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8,
+      "status": "survived"
     },
     {
       "text": "On topic compression composition and ordering, Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders reports: The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters.",
@@ -19077,9 +19031,9 @@
     {
       "text": "On topic calibration and falsifiability of LLM agents, Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers reports: Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. [restricted: narrower scope within calibration and falsifiability of LLM agents (run 2026-12-10)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.5,
+      "confidence": 0.3333333333333333,
       "passed": 0,
-      "failed": 0,
+      "failed": 1,
       "logical_form": "",
       "scope": {
         "topic": "calibration and falsifiability of LLM agents",
@@ -19093,7 +19047,7 @@
       "id": "0c4f58248fc9707f1d79db5e",
       "source_url": "http://arxiv.org/abs/2612.15491v1",
       "status_override": "",
-      "beta_confidence": 0.5,
+      "beta_confidence": 0.3333333333333333,
       "status": "active"
     },
     {
@@ -19118,8 +19072,8 @@
     {
       "text": "On topic calibration and falsifiability of LLM agents, Learning to Write Contextualized Visual Memories for Personal AI Agents reports: Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful.",
       "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8333333333333334,
+      "passed": 4,
       "failed": 0,
       "logical_form": "abs_diff_lt",
       "scope": {
@@ -19131,8 +19085,8 @@
       "id": "6cade73fa8f5c31f035582db",
       "source_url": "http://arxiv.org/abs/2612.15489v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8333333333333334,
+      "status": "survived"
     },
     {
       "text": "On topic calibration and falsifiability of LLM agents, On the science of autonomous research and discovery I reports: We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks.",
@@ -19270,8 +19224,8 @@
     {
       "text": "On topic calibration and falsifiability of LLM agents, CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction reports: Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8333333333333334,
+      "passed": 4,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -19283,14 +19237,14 @@
       "id": "9af29eb06f7d9f53365c11ca",
       "source_url": "http://arxiv.org/abs/2612.15486v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8333333333333334,
+      "status": "survived"
     },
     {
       "text": "On topic calibration and falsifiability of LLM agents, DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion reports: Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.6666666666666666,
-      "passed": 1,
+      "confidence": 0.75,
+      "passed": 2,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -19302,7 +19256,7 @@
       "id": "2b9087f66ee3bb4c735c5e88",
       "source_url": "http://arxiv.org/abs/2612.15485v1",
       "status_override": "",
-      "beta_confidence": 0.6666666666666666,
+      "beta_confidence": 0.75,
       "status": "active"
     },
     {
@@ -19403,8 +19357,8 @@
     {
       "text": "On topic world models and curiosity-driven learning, Optical spectropolarimetry of two $γ$-ray-emitting narrow-line Seyfert 1 galaxies: A probe of broad-line region geometry reports: The discovery of $γ$-ray-emitting narrow-line Seyfert 1 ($γ$-NLSy1) galaxies by Fermi challenged the conventional picture of relativistic jet formation in AGN.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.6666666666666666,
-      "passed": 1,
+      "confidence": 0.75,
+      "passed": 2,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -19416,14 +19370,14 @@
       "id": "960e2c55660b18fd95ec736e",
       "source_url": "http://arxiv.org/abs/2612.15471v1",
       "status_override": "",
-      "beta_confidence": 0.6666666666666666,
+      "beta_confidence": 0.75,
       "status": "active"
     },
     {
       "text": "On topic world models and curiosity-driven learning, Proof or Hack? Hacks are Contagious, Intelligence is Less So reports: AI systems are starting to solve scientific problems beyond human reach.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.6666666666666666,
-      "passed": 1,
+      "confidence": 0.75,
+      "passed": 2,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -19435,14 +19389,14 @@
       "id": "b19bb42d56392a7f60b2fc5a",
       "source_url": "http://arxiv.org/abs/2612.15466v1",
       "status_override": "",
-      "beta_confidence": 0.6666666666666666,
+      "beta_confidence": 0.75,
       "status": "active"
     },
     {
       "text": "On topic activation-aware quantization, One Motion--Staticity Sphere: Proper Time as a Conditional Mass Response, large real forms and their Gauss--Bonnet closure, oriented planes for spin, response geometry without symmetry, and the limits of mass clocks reports: The motion-staticity relation $|\\mathbf D|^2+S^2=1$, with $\\mathbf D=\\mathbf v/c$ and $S=dτ/dt$, places a massive carrier on a unit sphere whose poles are rest and light.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.6666666666666666,
-      "passed": 1,
+      "confidence": 0.75,
+      "passed": 2,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -19454,7 +19408,7 @@
       "id": "8efb312e29e624239a7f91a7",
       "source_url": "http://arxiv.org/abs/2612.15474v1",
       "status_override": "",
-      "beta_confidence": 0.6666666666666666,
+      "beta_confidence": 0.75,
       "status": "active"
     },
     {
@@ -19477,56 +19431,65 @@
       "status": "survived"
     },
     {
-      "text": "On topic activation-aware quantization, Directed Feedback Vertex Set has No Polynomial Kernel reports: We give a polynomial parameter transformation from Set Cover parameterized by universe size to Directed Feedback Vertex Set (DFVS) parameterized by solution size $k$.",
+      "text": "On topic activation-aware quantization, Directed Feedback Vertex Set has No Polynomial Kernel reports: We give a polynomial parameter transformation from Set Cover parameterized by universe size to Directed Feedback Vertex Set (DFVS) parameterized by solution size $k$. [restricted: narrower scope within activation-aware quantization (run 2026-12-15)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.6,
-      "passed": 2,
-      "failed": 1,
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
       "logical_form": "",
       "scope": {
         "topic": "activation-aware quantization",
-        "source": "arxiv"
+        "source": "arxiv",
+        "restrictions": [
+          "narrower scope within activation-aware quantization (run 2026-12-15)"
+        ]
       },
       "reference_class": "activation-aware quantization / arxiv findings",
-      "reformulation_count": 0,
+      "reformulation_count": 1,
       "id": "1aa4f983404398b8f1d677b4",
       "source_url": "http://arxiv.org/abs/2612.15451v1",
       "status_override": "",
-      "beta_confidence": 0.6,
+      "beta_confidence": 0.5,
       "status": "active"
     },
     {
-      "text": "On topic activation-aware quantization, A deterministic $2$-approximation via linear programming for directed feedback vertex sets in tournaments reports: We give a deterministic $2$-approximation algorithm for the node-weighted Directed Feedback Vertex Set problem in tournaments, with run time $O(n^{701})$ (suppressing factors polynomial in the encoding length of the weights).",
+      "text": "On topic activation-aware quantization, A deterministic $2$-approximation via linear programming for directed feedback vertex sets in tournaments reports: We give a deterministic $2$-approximation algorithm for the node-weighted Directed Feedback Vertex Set problem in tournaments, with run time $O(n^{701})$ (suppressing factors polynomial in the encoding length of the weights). [restricted: narrower scope within activation-aware quantization (run 2026-12-15)]",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.6,
-      "passed": 2,
-      "failed": 1,
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
       "logical_form": "",
       "scope": {
         "topic": "activation-aware quantization",
-        "source": "arxiv"
+        "source": "arxiv",
+        "restrictions": [
+          "narrower scope within activation-aware quantization (run 2026-12-15)"
+        ]
       },
       "reference_class": "activation-aware quantization / arxiv findings",
-      "reformulation_count": 0,
+      "reformulation_count": 1,
       "id": "86db0316966d634fb8aa3e16",
       "source_url": "http://arxiv.org/abs/2612.15472v1",
       "status_override": "",
-      "beta_confidence": 0.6,
+      "beta_confidence": 0.5,
       "status": "active"
     },
     {
-      "text": "On topic activation-aware quantization, CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology reports: Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images.",
+      "text": "On topic activation-aware quantization, CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology reports: Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images. [restricted: narrower scope within activation-aware quantization (run 2026-12-15)]",
       "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
       "confidence": 0.5,
-      "passed": 1,
-      "failed": 1,
+      "passed": 0,
+      "failed": 0,
       "logical_form": "abs_diff_lt",
       "scope": {
         "topic": "activation-aware quantization",
-        "source": "arxiv"
+        "source": "arxiv",
+        "restrictions": [
+          "narrower scope within activation-aware quantization (run 2026-12-15)"
+        ]
       },
       "reference_class": "activation-aware quantization / arxiv findings",
-      "reformulation_count": 0,
+      "reformulation_count": 1,
       "id": "43b82f2c760f73f995877f1a",
       "source_url": "http://arxiv.org/abs/2612.15465v1",
       "status_override": "",
@@ -19536,9 +19499,9 @@
     {
       "text": "On topic structured sparsity and hardware-matched pruning, Strong edge coloring of bipartite graphs with restricted Ore-degree reports: In a strong edge coloring, any two edges that are incident or joined by a third edge receive distinct colors.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
-      "failed": 0,
+      "confidence": 0.7142857142857143,
+      "passed": 4,
+      "failed": 1,
       "logical_form": "",
       "scope": {
         "topic": "structured sparsity and hardware-matched pruning",
@@ -19549,14 +19512,14 @@
       "id": "3dd288c64a4c0127a1d92cb8",
       "source_url": "http://arxiv.org/abs/2612.15484v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.7142857142857143,
+      "status": "survived"
     },
     {
       "text": "On topic structured sparsity and hardware-matched pruning, VoltEDA: Nonlinear Electrodermal Activity Decomposition Using Volterra-Laguerre Modeling reports: Common decomposition methods for electrodermal activity (EDA), which reflects sympathetic sudomotor activity, assume linear driver-response dynamics.",
       "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
-      "confidence": 0.75,
-      "passed": 2,
+      "confidence": 0.8333333333333334,
+      "passed": 4,
       "failed": 0,
       "logical_form": "",
       "scope": {
@@ -19568,8 +19531,8 @@
       "id": "40c40950a0390f0f264cb9c1",
       "source_url": "http://arxiv.org/abs/2612.15453v1",
       "status_override": "",
-      "beta_confidence": 0.75,
-      "status": "active"
+      "beta_confidence": 0.8333333333333334,
+      "status": "survived"
     },
     {
       "text": "On topic compression composition and ordering, Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use reports: Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads.",
@@ -19643,6 +19606,654 @@
       "reformulation_count": 0,
       "id": "0e3f011e6cb2ed7d82f2a6fa",
       "source_url": "http://arxiv.org/abs/2612.15479v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic calibration and falsifiability of LLM agents, ArcheOne-3D: Grounding Any 3D Object in the Wild reports: Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. [restricted: narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)]",
+      "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "abs_diff_lt",
+      "scope": {
+        "topic": "calibration and falsifiability of LLM agents",
+        "source": "arxiv",
+        "restrictions": [
+          "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)"
+        ]
+      },
+      "reference_class": "calibration and falsifiability of LLM agents / arxiv findings",
+      "reformulation_count": 1,
+      "id": "7a145499ae61c4ccffcf041a",
+      "source_url": "http://arxiv.org/abs/2612.19038v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic calibration and falsifiability of LLM agents, SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images reports: Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. [restricted: narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)]",
+      "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "abs_diff_lt",
+      "scope": {
+        "topic": "calibration and falsifiability of LLM agents",
+        "source": "arxiv",
+        "restrictions": [
+          "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)"
+        ]
+      },
+      "reference_class": "calibration and falsifiability of LLM agents / arxiv findings",
+      "reformulation_count": 1,
+      "id": "944cf2626a1d484aa9b90aad",
+      "source_url": "http://arxiv.org/abs/2612.19037v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic calibration and falsifiability of LLM agents, The Three Fates of the Proton in Minimal Unified Theories reports: We complete the classification of gauge-mediated proton decay in minimal unified theories by calculating the rate in electroweak-flavor unification.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "calibration and falsifiability of LLM agents",
+        "source": "arxiv"
+      },
+      "reference_class": "calibration and falsifiability of LLM agents / arxiv findings",
+      "reformulation_count": 0,
+      "id": "8c6d0e673a79924d5dc67497",
+      "source_url": "http://arxiv.org/abs/2612.19036v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic calibration and falsifiability of LLM agents, Isolated $\\mathcal{N}=1$, $D=4$ Minkowski Vacua reports: We construct isolated four-dimensional $\\mathcal{N}=1$ Minkowski vacua of type IIB string theory, in which all moduli, including one from a twisted sector, are massive and no D3-branes are present.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "calibration and falsifiability of LLM agents",
+        "source": "arxiv"
+      },
+      "reference_class": "calibration and falsifiability of LLM agents / arxiv findings",
+      "reformulation_count": 0,
+      "id": "51e11078e6ae0b34df4926b5",
+      "source_url": "http://arxiv.org/abs/2612.19035v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic calibration and falsifiability of LLM agents, PLAMI: Efficient Robot Agents for Long-Horizon Manipulation reports: Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.9166666666666666,
+      "passed": 21,
+      "failed": 1,
+      "logical_form": "",
+      "scope": {
+        "topic": "calibration and falsifiability of LLM agents",
+        "source": "arxiv"
+      },
+      "reference_class": "calibration and falsifiability of LLM agents / arxiv findings",
+      "reformulation_count": 0,
+      "id": "e83df019b916bb378866b6aa",
+      "source_url": "http://arxiv.org/abs/2612.19034v1",
+      "status_override": "",
+      "beta_confidence": 0.9166666666666666,
+      "status": "survived"
+    },
+    {
+      "text": "On topic calibration and falsifiability of LLM agents, Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation reports: Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. [restricted: narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)]",
+      "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "abs_diff_lt",
+      "scope": {
+        "topic": "calibration and falsifiability of LLM agents",
+        "source": "arxiv",
+        "restrictions": [
+          "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)"
+        ]
+      },
+      "reference_class": "calibration and falsifiability of LLM agents / arxiv findings",
+      "reformulation_count": 1,
+      "id": "c4b0aea7df825b95a1abc171",
+      "source_url": "http://arxiv.org/abs/2612.19032v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic calibration and falsifiability of LLM agents, Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs reports: Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "calibration and falsifiability of LLM agents",
+        "source": "arxiv"
+      },
+      "reference_class": "calibration and falsifiability of LLM agents / arxiv findings",
+      "reformulation_count": 0,
+      "id": "46eea54b5bca724c8e3212f6",
+      "source_url": "http://arxiv.org/abs/2612.19029v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic calibration and falsifiability of LLM agents, PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics reports: Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). [restricted: narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)]",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "calibration and falsifiability of LLM agents",
+        "source": "arxiv",
+        "restrictions": [
+          "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)"
+        ]
+      },
+      "reference_class": "calibration and falsifiability of LLM agents / arxiv findings",
+      "reformulation_count": 1,
+      "id": "471937274b1fe4c9c9d03289",
+      "source_url": "http://arxiv.org/abs/2612.19022v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic calibration and falsifiability of LLM agents, HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering reports: Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. [restricted: narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)]",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "calibration and falsifiability of LLM agents",
+        "source": "arxiv",
+        "restrictions": [
+          "narrower scope within calibration and falsifiability of LLM agents (run 2026-12-15)"
+        ]
+      },
+      "reference_class": "calibration and falsifiability of LLM agents / arxiv findings",
+      "reformulation_count": 1,
+      "id": "b5b01c24d909e37e6afb5b78",
+      "source_url": "http://arxiv.org/abs/2612.19018v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic hidden variable detection / causal discovery from residuals, EigenMark : Robust and Undetectable Image Watermarking reports: We study robust and computationally undetectable image watermarking for diffusion models.",
+      "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
+      "confidence": 0.75,
+      "passed": 2,
+      "failed": 0,
+      "logical_form": "abs_diff_lt",
+      "scope": {
+        "topic": "hidden variable detection / causal discovery from residuals",
+        "source": "arxiv"
+      },
+      "reference_class": "hidden variable detection / causal discovery from residuals / arxiv findings",
+      "reformulation_count": 0,
+      "id": "ebe4e98358f77223cd83b5d1",
+      "source_url": "http://arxiv.org/abs/2612.19030v1",
+      "status_override": "",
+      "beta_confidence": 0.75,
+      "status": "active"
+    },
+    {
+      "text": "On topic hidden variable detection / causal discovery from residuals, Individualized predictive uncertainty via distributional random forests reports: Reliable prediction requires knowing not only what to predict but how much to trust each prediction.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6,
+      "passed": 2,
+      "failed": 1,
+      "logical_form": "",
+      "scope": {
+        "topic": "hidden variable detection / causal discovery from residuals",
+        "source": "arxiv"
+      },
+      "reference_class": "hidden variable detection / causal discovery from residuals / arxiv findings",
+      "reformulation_count": 0,
+      "id": "91c836031db2a50638238545",
+      "source_url": "http://arxiv.org/abs/2612.19021v1",
+      "status_override": "",
+      "beta_confidence": 0.6,
+      "status": "active"
+    },
+    {
+      "text": "On topic hidden variable detection / causal discovery from residuals, Intrinsic multiplicity of OB stars from Gaia DR4 epoch astrometry: binary fraction and period distributions across mass and age reports: Binary statistics of massive stars are crucial input for binary evolution theories and population synthesis models.",
+      "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "abs_diff_lt",
+      "scope": {
+        "topic": "hidden variable detection / causal discovery from residuals",
+        "source": "arxiv"
+      },
+      "reference_class": "hidden variable detection / causal discovery from residuals / arxiv findings",
+      "reformulation_count": 0,
+      "id": "d1cb980a008d544f421ba2b1",
+      "source_url": "http://arxiv.org/abs/2612.19019v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic hidden variable detection / causal discovery from residuals, Accelerating elastoplastic property characterization under manufacturing-induced variability through stochastic inverse modeling of indentation data reports: Characterizing mechanical properties and their variability across manufacturing and processing conditions is critical for robust design and qualification, yet conventional tensile testing is destructive, material-intensive, and too slow to scale to the many specimens that manufacturing-induced varia",
+      "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "abs_diff_lt",
+      "scope": {
+        "topic": "hidden variable detection / causal discovery from residuals",
+        "source": "arxiv"
+      },
+      "reference_class": "hidden variable detection / causal discovery from residuals / arxiv findings",
+      "reformulation_count": 0,
+      "id": "6cd72ebbe5f574d9d1f9ca69",
+      "source_url": "http://arxiv.org/abs/2612.19006v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic hidden variable detection / causal discovery from residuals, A Rank-Based Diagonal-Off-Diagonal Test of Independence for Continuous Random Variables reports: We propose a rank-based test of independence for two continuous random variables using a diagonal-off-diagonal contrast.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.75,
+      "passed": 2,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "hidden variable detection / causal discovery from residuals",
+        "source": "arxiv"
+      },
+      "reference_class": "hidden variable detection / causal discovery from residuals / arxiv findings",
+      "reformulation_count": 0,
+      "id": "80aa19a3f29a62a881772d6e",
+      "source_url": "http://arxiv.org/abs/2612.19005v1",
+      "status_override": "",
+      "beta_confidence": 0.75,
+      "status": "active"
+    },
+    {
+      "text": "On topic hidden variable detection / causal discovery from residuals, Path-Complete Supermartingale Certificates reports: Supermartingale certificates provide mathematically rigorous guarantees that a stochastic process satisfies a formal specification of its intended behaviour within a desired probability bound.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "hidden variable detection / causal discovery from residuals",
+        "source": "arxiv"
+      },
+      "reference_class": "hidden variable detection / causal discovery from residuals / arxiv findings",
+      "reformulation_count": 0,
+      "id": "fec5215ba4a652a329fd26bc",
+      "source_url": "http://arxiv.org/abs/2612.19033v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic activation-aware quantization, Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models reports: Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.75,
+      "passed": 2,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "activation-aware quantization",
+        "source": "arxiv"
+      },
+      "reference_class": "activation-aware quantization / arxiv findings",
+      "reformulation_count": 0,
+      "id": "e6ebce1a20126214f1123b8a",
+      "source_url": "http://arxiv.org/abs/2612.19017v1",
+      "status_override": "",
+      "beta_confidence": 0.75,
+      "status": "active"
+    },
+    {
+      "text": "On topic activation-aware quantization, SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks reports: Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "activation-aware quantization",
+        "source": "arxiv"
+      },
+      "reference_class": "activation-aware quantization / arxiv findings",
+      "reformulation_count": 0,
+      "id": "c1dcb59220ca09e5ff2614c0",
+      "source_url": "http://arxiv.org/abs/2612.19015v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic activation-aware quantization, Additive Combinatorics and Quantum Information Theory reports: In recent years, deep connections have emerged between quantum information theory and additive combinatorics, yielding new algorithms and mathematical insights in both fields.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.75,
+      "passed": 2,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "activation-aware quantization",
+        "source": "arxiv"
+      },
+      "reference_class": "activation-aware quantization / arxiv findings",
+      "reformulation_count": 0,
+      "id": "7384fd0d3779f07383789de5",
+      "source_url": "http://arxiv.org/abs/2612.18993v1",
+      "status_override": "",
+      "beta_confidence": 0.75,
+      "status": "active"
+    },
+    {
+      "text": "On topic activation-aware quantization, Spinors on conformal Patterson-Walker spaces reports: We provide an explicit description of the prolongation of the twistor equation on irreducible spinor fields of valence two in even dimensions.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "activation-aware quantization",
+        "source": "arxiv"
+      },
+      "reference_class": "activation-aware quantization / arxiv findings",
+      "reformulation_count": 0,
+      "id": "63263a238a50ed9f55ba334b",
+      "source_url": "http://arxiv.org/abs/2612.19009v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic structured sparsity and hardware-matched pruning, Symmetry Breaking in QED$_3$ from Anti-de Sitter Space reports: We study 3d QED with an even number $N_f$ of fermions and gauge coupling $e^2$ in rigid AdS$_3$ with radius $L$.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "structured sparsity and hardware-matched pruning",
+        "source": "arxiv"
+      },
+      "reference_class": "structured sparsity and hardware-matched pruning / arxiv findings",
+      "reformulation_count": 0,
+      "id": "038f86dd98c2dba24a15d077",
+      "source_url": "http://arxiv.org/abs/2612.19013v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic structured sparsity and hardware-matched pruning, Protective-Action-Decision-Making during Rapid-Onset Hazards: Critical Decision Sequences and Concerns among Households and Small Businesses in Oklahoma reports: Effective risk communication and timely protective action are critical for reducing disaster risk, particularly during rapid-onset hazards such as tornadoes.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.75,
+      "passed": 2,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "structured sparsity and hardware-matched pruning",
+        "source": "arxiv"
+      },
+      "reference_class": "structured sparsity and hardware-matched pruning / arxiv findings",
+      "reformulation_count": 0,
+      "id": "32be5bcbe4f9dd3f9528643a",
+      "source_url": "http://arxiv.org/abs/2612.19002v1",
+      "status_override": "",
+      "beta_confidence": 0.75,
+      "status": "active"
+    },
+    {
+      "text": "On topic structured sparsity and hardware-matched pruning, Fidelity estimation of $T$-gate networks with stabilizer operations reports: In fault-tolerant architectures based on injected magic states, non-Clifford $T$ gates can dominate resource costs and logical errors, and their errors may be coherent, correlated between uses, and carried from one use to the next by a quantum memory.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.75,
+      "passed": 2,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "structured sparsity and hardware-matched pruning",
+        "source": "arxiv"
+      },
+      "reference_class": "structured sparsity and hardware-matched pruning / arxiv findings",
+      "reformulation_count": 0,
+      "id": "f568af18b97946d064b43e76",
+      "source_url": "http://arxiv.org/abs/2612.18989v1",
+      "status_override": "",
+      "beta_confidence": 0.75,
+      "status": "active"
+    },
+    {
+      "text": "On topic structured sparsity and hardware-matched pruning, Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting reports: Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "structured sparsity and hardware-matched pruning",
+        "source": "arxiv"
+      },
+      "reference_class": "structured sparsity and hardware-matched pruning / arxiv findings",
+      "reformulation_count": 0,
+      "id": "2e34d2e15a64807dc1a281af",
+      "source_url": "http://arxiv.org/abs/2612.18959v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic structured sparsity and hardware-matched pruning, metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs reports: Autoregressive Large Language Models (LLMs) generate text one token at a time, and each token reads every weight from memory, so on edge devices, decoding is limited by memory bandwidth. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-15)]",
+      "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "abs_diff_lt",
+      "scope": {
+        "topic": "structured sparsity and hardware-matched pruning",
+        "source": "semantic_scholar",
+        "restrictions": [
+          "narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-15)"
+        ]
+      },
+      "reference_class": "structured sparsity and hardware-matched pruning / semantic_scholar findings",
+      "reformulation_count": 1,
+      "id": "ad03c548dd885c150b29853f",
+      "source_url": "https://www.semanticscholar.org/paper/fb6cd6136625362a74cad0a94be1eaab0fffed25",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic structured sparsity and hardware-matched pruning, Is 2:4 Sparsity Still Worth It? Semi-Structured Sparsity versus Quantization in LLM Inference reports: NVIDIA tensor cores have supported 2:4 semi-structured sparsity since Ampere, and the pattern composes with quantization. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-15)]",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "structured sparsity and hardware-matched pruning",
+        "source": "semantic_scholar",
+        "restrictions": [
+          "narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-15)"
+        ]
+      },
+      "reference_class": "structured sparsity and hardware-matched pruning / semantic_scholar findings",
+      "reformulation_count": 1,
+      "id": "6f991a3a1512f9e4e2ab616d",
+      "source_url": "https://doi.org/10.48550/arXiv.2610.28947",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic structured sparsity and hardware-matched pruning, Beyond Compliance: Norm Internalisation in Multi-Agent Systems reports: Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "structured sparsity and hardware-matched pruning",
+        "source": "arxiv"
+      },
+      "reference_class": "structured sparsity and hardware-matched pruning / arxiv findings",
+      "reformulation_count": 0,
+      "id": "bdf6f348001ef3a4795254b0",
+      "source_url": "http://arxiv.org/abs/2612.19031v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic structured sparsity and hardware-matched pruning, Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing reports: Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "structured sparsity and hardware-matched pruning",
+        "source": "arxiv"
+      },
+      "reference_class": "structured sparsity and hardware-matched pruning / arxiv findings",
+      "reformulation_count": 0,
+      "id": "c495ee1022c63fea2dff947e",
+      "source_url": "http://arxiv.org/abs/2612.19001v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic compression composition and ordering, Nonlinear Relaxation Clocks and the Mpemba Effect reports: The Mpemba effect, in which a system prepared farther from its steady state relaxes toward it faster than one prepared closer, has emerged as a ubiquitous feature of anomalous relaxation.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "compression composition and ordering",
+        "source": "arxiv"
+      },
+      "reference_class": "compression composition and ordering / arxiv findings",
+      "reformulation_count": 0,
+      "id": "a0cb97b2936dbdfd59485425",
+      "source_url": "http://arxiv.org/abs/2612.19028v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic compression composition and ordering, Multifractality meets Quantum Designs reports: Ensembles of random states that reproduce the first $k$ moments of the Haar measure, known as quantum state $k$-designs, are a central resource in quantum information and a hallmark of ergodicity.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "compression composition and ordering",
+        "source": "arxiv"
+      },
+      "reference_class": "compression composition and ordering / arxiv findings",
+      "reformulation_count": 0,
+      "id": "4bdc0ca4fe38fa603e246c40",
+      "source_url": "http://arxiv.org/abs/2612.19025v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic compression composition and ordering, A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies reports: Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "compression composition and ordering",
+        "source": "arxiv"
+      },
+      "reference_class": "compression composition and ordering / arxiv findings",
+      "reformulation_count": 0,
+      "id": "f6fad3236242982e92039752",
+      "source_url": "http://arxiv.org/abs/2612.19026v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic representation geometry under compression, True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models reports: Subword tokenizers often split closely related word forms into entirely different tokens.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "representation geometry under compression",
+        "source": "arxiv"
+      },
+      "reference_class": "representation geometry under compression / arxiv findings",
+      "reformulation_count": 0,
+      "id": "3aae07c198711de80c18fdd6",
+      "source_url": "http://arxiv.org/abs/2612.19027v1",
+      "status_override": "",
+      "beta_confidence": 0.5,
+      "status": "active"
+    },
+    {
+      "text": "On topic representation geometry under compression, FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition reports: Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data.",
+      "falsification": "Numeric check: an independent replication or reanalysis fails to reproduce the reported quantitative effect within a factor of 2.",
+      "confidence": 0.6666666666666666,
+      "passed": 1,
+      "failed": 0,
+      "logical_form": "abs_diff_lt",
+      "scope": {
+        "topic": "representation geometry under compression",
+        "source": "arxiv"
+      },
+      "reference_class": "representation geometry under compression / arxiv findings",
+      "reformulation_count": 0,
+      "id": "6af947ddf1786ff0b1f635c5",
+      "source_url": "http://arxiv.org/abs/2612.19012v1",
+      "status_override": "",
+      "beta_confidence": 0.6666666666666666,
+      "status": "active"
+    },
+    {
+      "text": "On topic representation geometry under compression, Optimal bounds on permutation-invariant quantum error-correcting codes reports: We prove an optimal scaling law for the minimum blocklength of permutation-invariant (PI) quantum codes.",
+      "falsification": "Replication check: an independent replication or reanalysis of the reported result contradicts it on the same task/metric class.",
+      "confidence": 0.5,
+      "passed": 0,
+      "failed": 0,
+      "logical_form": "",
+      "scope": {
+        "topic": "representation geometry under compression",
+        "source": "arxiv"
+      },
+      "reference_class": "representation geometry under compression / arxiv findings",
+      "reformulation_count": 0,
+      "id": "579cf905de73c5cdc9617569",
+      "source_url": "http://arxiv.org/abs/2612.19024v1",
       "status_override": "",
       "beta_confidence": 0.5,
       "status": "active"
