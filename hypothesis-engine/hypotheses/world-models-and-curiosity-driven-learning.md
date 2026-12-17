@@ -1,6 +1,6 @@
 # Hypothesis draft: world models and curiosity-driven learning
 
-_Regenerated 2026-12-15T00:07:36+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-17T12:14:59+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic world models and curiosity-driven learning, Skyrmion Fractional Chern Insulator: An Intrinsically Multiband Route to Fractionalization in Rhombohedral Graphene reports: We propose an unconventional microscopic origin for the fractional quantum anomalous Hall (FQAH) effect in rhombohedral graphene moiré superlattices: skyrmion fractionalization.
 
-Status: **NEW HYPOTHESIS** (139 surviving claims)
+Status: **NEW HYPOTHESIS** (141 surviving claims)
 
 ## Supporting claims
 
@@ -16,6 +16,7 @@ Status: **NEW HYPOTHESIS** (139 surviving claims)
 - (0.86) On topic world models and curiosity-driven learning, AssemblyWorld: Rethinking 3D Assembly with General-Purpose Agents reports: The task of 3D assembly requires translating an understanding of parts and their relationships into precise spatial arrangements. — [source](http://arxiv.org/abs/2609.40353v1)
 - (0.86) On topic world models and curiosity-driven learning, Value of Adding AI Weather Model Ensembles to a Multi-model Probabilistic Blend reports: Many weather forecasting organizations use a multi-model blend of ensemble members from different prediction systems to obtain a more accurate forecast. — [source](http://arxiv.org/abs/2610.42130v1)
 - (0.86) On topic world models and curiosity-driven learning, FrontierPhysics: Evaluating Agents for End-to-End Physics Research reports: AI agents are playing an increasingly important role in physics research. — [source](http://arxiv.org/abs/2611.06910v1)
+- (0.86) On topic world models and curiosity-driven learning, Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development reports: Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). — [source](http://arxiv.org/abs/2612.27214v1)
 - (0.83) On topic world models and curiosity-driven learning, Optical extinction and near-field properties of plasmonic dimers: Role of particle shape and separation reports: Localized surface plasmons (LSPs) supported by metallic nanostructures exhibit a great tunability of their resonance frequencies and associated spatial field distributions. — [source](http://arxiv.org/abs/2608.26073v1)
 - (0.83) On topic world models and curiosity-driven learning, ExoMOD II. A Statistical Model of Transit Timing Variations in Kepler Multi-Planet Systems reports: In Paper I (Nesvorný et al. — [source](http://arxiv.org/abs/2608.28550v1)
 - (0.83) On topic world models and curiosity-driven learning, Video Generative Models as Geometry Learner reports: Recent generative approaches to geometry estimation adapt pretrained image diffusion models and treat the task as image-conditioned generation. — [source](http://arxiv.org/abs/2608.28549v1)
@@ -146,9 +147,10 @@ Status: **NEW HYPOTHESIS** (139 surviving claims)
 - (0.80) On topic world models and curiosity-driven learning, Toward turbulence closure without Reynolds decomposition: momentum transport by vortical disturbances in plane Couette flow reports: Can a velocity field built from vortical elements reproduce the mean profile and drag of turbulent plane Couette flow? — [source](http://arxiv.org/abs/2612.07947v1)
 - (0.80) On topic world models and curiosity-driven learning, Curiosity-Driven Exploration Discovers Diverse Proteinâ€“Ligand Interaction Profiles Across Protein Families reports: Drug discovery campaigns typically optimize binding affinity, converging on narrow chemical series that explore only one binding mode. — [source](https://doi.org/10.1162/isal.a.972)
 - (0.80) On topic world models and curiosity-driven learning, Curiosity-driven Exploration for Mapless Navigation with Deep Reinforcement Learning reports: This paper investigates exploration strategies of Deep Reinforcement Learning (DRL) methods to learn navigation policies for mobile robots. — [source](https://doi.org/10.48550/arXiv.1804.00456)
-- (0.75) On topic world models and curiosity-driven learning, Optical spectropolarimetry of two $γ$-ray-emitting narrow-line Seyfert 1 galaxies: A probe of broad-line region geometry reports: The discovery of $γ$-ray-emitting narrow-line Seyfert 1 ($γ$-NLSy1) galaxies by Fermi challenged the conventional picture of relativistic jet formation in AGN. — [source](http://arxiv.org/abs/2612.15471v1)
-- (0.75) On topic world models and curiosity-driven learning, Proof or Hack? Hacks are Contagious, Intelligence is Less So reports: AI systems are starting to solve scientific problems beyond human reach. — [source](http://arxiv.org/abs/2612.15466v1)
+- (0.80) On topic world models and curiosity-driven learning, Optical spectropolarimetry of two $γ$-ray-emitting narrow-line Seyfert 1 galaxies: A probe of broad-line region geometry reports: The discovery of $γ$-ray-emitting narrow-line Seyfert 1 ($γ$-NLSy1) galaxies by Fermi challenged the conventional picture of relativistic jet formation in AGN. — [source](http://arxiv.org/abs/2612.15471v1)
+- (0.80) On topic world models and curiosity-driven learning, Proof or Hack? Hacks are Contagious, Intelligence is Less So reports: AI systems are starting to solve scientific problems beyond human reach. — [source](http://arxiv.org/abs/2612.15466v1)
 - (0.71) On topic world models and curiosity-driven learning, of Suﬃcient Statistic Time Series for Active Inference reports: (no abstract) — [source](https://www.semanticscholar.org/paper/b4ac341c718db504c56edd6ccc037b60bfb4fd24)
+- (0.71) On topic world models and curiosity-driven learning, Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design reports: AI agents can design circuit boards, but they have no unit tests to check their own edits. — [source](http://arxiv.org/abs/2612.27211v1)
 - (0.67) On topic world models and curiosity-driven learning, Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing reports: Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. — [source](http://arxiv.org/abs/2612.06310v1)
 - (0.67) On topic world models and curiosity-driven learning, Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours reports: Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. [restricted: narrower scope within world models and curiosity-driven learning (run 2026-12-04)] — [source](http://arxiv.org/abs/2612.06312v1)
 
