@@ -1,6 +1,6 @@
 # Hypothesis draft: hidden variable detection / causal discovery from residuals
 
-_Regenerated 2026-12-17T12:14:59+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-21T13:59:40+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic hidden variable detection / causal discovery from residuals, Mixed identities for simple locally finite groups reports: A mixed identity of a group is a nontrivial word with constants that vanishes under every substitution of its variables.
 
-Status: **NEW HYPOTHESIS** (60 surviving claims)
+Status: **NEW HYPOTHESIS** (61 surviving claims)
 
 ## Supporting claims
 
@@ -23,6 +23,7 @@ Status: **NEW HYPOTHESIS** (60 surviving claims)
 - (0.83) On topic hidden variable detection / causal discovery from residuals, Improving External Prediction in New Clusters with Mixed-Effects Models: Implications for Multicenter Studies reports: Prediction models developed from multicenter data are often applied to new centers. — [source](http://arxiv.org/abs/2611.24929v1)
 - (0.83) On topic hidden variable detection / causal discovery from residuals, EigenMark : Robust and Undetectable Image Watermarking reports: We study robust and computationally undetectable image watermarking for diffusion models. — [source](http://arxiv.org/abs/2612.19030v1)
 - (0.83) On topic hidden variable detection / causal discovery from residuals, A Rank-Based Diagonal-Off-Diagonal Test of Independence for Continuous Random Variables reports: We propose a rank-based test of independence for two continuous random variables using a diagonal-off-diagonal contrast. — [source](http://arxiv.org/abs/2612.19005v1)
+- (0.80) On topic hidden variable detection / causal discovery from residuals, Mixed identities for simple locally finite groups reports: A mixed identity of a group is a nontrivial word with constants that vanishes under every substitution of its variables. — [source](http://arxiv.org/abs/2608.14537v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, Joint Estimation of Sparse Multilayer Networks via Graph Limits reports: Network datasets in modern applications often involve multiple types of interactions occurring over a shared set of individuals. — [source](http://arxiv.org/abs/2608.14536v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, Probabilistic Representation and Convergence of Gromov-Wasserstein Gradient Flows reports: Wasserstein gradient flows are intimately connected with evolution partial differential equations and diffusion processes. — [source](http://arxiv.org/abs/2608.19198v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, Classical versus non-classical photon states for detecting vacuum non-linearity reports: Quantum electrodynamics (QED) predicts that the vacuum should behave as a non-linear medium. — [source](http://arxiv.org/abs/2608.21361v1)
@@ -63,9 +64,9 @@ Status: **NEW HYPOTHESIS** (60 surviving claims)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, Introspective Features for Failure Prediction in Vision-Language-Action Models reports: Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. — [source](http://arxiv.org/abs/2612.06308v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages reports: Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. — [source](http://arxiv.org/abs/2612.06303v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, Integrable Landau--Zener Hamiltonians of Majorana fermions reports: We introduce a family of $N$ explicitly time-dependent integrable multistate Landau--Zener (MLZ) Hamiltonians, $H_1,\ldots,H_N$. — [source](http://arxiv.org/abs/2612.07973v1)
+- (0.80) On topic hidden variable detection / causal discovery from residuals, Intrinsic multiplicity of OB stars from Gaia DR4 epoch astrometry: binary fraction and period distributions across mass and age reports: Binary statistics of massive stars are crucial input for binary evolution theories and population synthesis models. — [source](http://arxiv.org/abs/2612.19019v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift reports: JWST observations of high-redshift supermassive black holes challenge models of black hole (BH) seeding and growth. — [source](http://arxiv.org/abs/2612.27207v1)
-- (0.75) On topic hidden variable detection / causal discovery from residuals, Mixed identities for simple locally finite groups reports: A mixed identity of a group is a nontrivial word with constants that vanishes under every substitution of its variables. — [source](http://arxiv.org/abs/2608.14537v1)
-- (0.75) On topic hidden variable detection / causal discovery from residuals, Intrinsic multiplicity of OB stars from Gaia DR4 epoch astrometry: binary fraction and period distributions across mass and age reports: Binary statistics of massive stars are crucial input for binary evolution theories and population synthesis models. — [source](http://arxiv.org/abs/2612.19019v1)
+- (0.75) On topic hidden variable detection / causal discovery from residuals, DeFormer: Latent-Based Music Source Separation Beyond Four Stems reports: In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. — [source](http://arxiv.org/abs/2612.27220v1)
 - (0.71) On topic hidden variable detection / causal discovery from residuals, High-recall causal discovery for autocorrelated time series with latent confounders reports: We present a new method for linear and nonlinear, lagged and contemporaneous constraint-based causal discovery from observational time series in the presence of latent confounders. — [source](https://doi.org/10.48550/arXiv.2007.01884)
 - (0.71) On topic hidden variable detection / causal discovery from residuals, What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network? reports: It is easy to record the loss or weight norm at each step of neural network training. — [source](http://arxiv.org/abs/2611.37938v1)
 - (0.67) On topic hidden variable detection / causal discovery from residuals, Causal discovery from time-series discrete data in the presence of latent confounders. reports: Learning causal structures from discrete time series data presents significant challenges, particularly in the presence of unobserved variables, or latent confounders, which are frequently encountered in real-world scenarios. — [source](https://doi.org/10.1016/j.neunet.2026.109426)

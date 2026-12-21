@@ -1,36 +1,36 @@
 # Hypothesis engine run report
 
-Run at: 2026-12-17T12:14:59+00:00
+Run at: 2026-12-21T13:59:40+00:00
 
 ## Stage counts
 
 - **topics**: 8
 - **raw_findings**: 175
-- **new_findings**: 31
-- **duplicates_skipped**: 144
-- **claims_staked**: 31
+- **new_findings**: 37
+- **duplicates_skipped**: 138
+- **claims_staked**: 37
 - **routed_to_unknown**: 0
-- **test_pass**: 203
-- **test_fail**: 80
-- **test_untested**: 175
-- **modify_reformulated**: 13
-- **modify_escape_hatched**: 2
+- **test_pass**: 182
+- **test_fail**: 52
+- **test_untested**: 182
+- **modify_reformulated**: 17
+- **modify_escape_hatched**: 3
 - **hidden_variable_suggestions**: []
 - **hypothesis_files**: 8
-- **new_hypotheses**: ['activation-aware quantization', 'world models and curiosity-driven learning', 'representation geometry under compression', 'calibration and falsifiability of LLM agents', 'hidden variable detection / causal discovery from residuals', 'deployment-aware compression metrics', 'structured sparsity and hardware-matched pruning', 'compression composition and ordering']
-- **total_claims_in_tree**: 1075
+- **new_hypotheses**: ['deployment-aware compression metrics', 'representation geometry under compression', 'hidden variable detection / causal discovery from residuals', 'activation-aware quantization', 'structured sparsity and hardware-matched pruning', 'compression composition and ordering', 'calibration and falsifiability of LLM agents', 'world models and curiosity-driven learning']
+- **total_claims_in_tree**: 1109
 
 ## New hypotheses
 NEW HYPOTHESIS
 
-- activation-aware quantization
-- world models and curiosity-driven learning
-- representation geometry under compression
-- calibration and falsifiability of LLM agents
-- hidden variable detection / causal discovery from residuals
 - deployment-aware compression metrics
+- representation geometry under compression
+- hidden variable detection / causal discovery from residuals
+- activation-aware quantization
 - structured sparsity and hardware-matched pruning
 - compression composition and ordering
+- calibration and falsifiability of LLM agents
+- world models and curiosity-driven learning
 
 ## Top hidden-variable suspects
 

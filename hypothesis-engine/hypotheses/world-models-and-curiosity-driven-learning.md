@@ -1,6 +1,6 @@
 # Hypothesis draft: world models and curiosity-driven learning
 
-_Regenerated 2026-12-17T12:14:59+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-21T13:59:40+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic world models and curiosity-driven learning, Skyrmion Fractional Chern Insulator: An Intrinsically Multiband Route to Fractionalization in Rhombohedral Graphene reports: We propose an unconventional microscopic origin for the fractional quantum anomalous Hall (FQAH) effect in rhombohedral graphene moiré superlattices: skyrmion fractionalization.
 
-Status: **NEW HYPOTHESIS** (141 surviving claims)
+Status: **NEW HYPOTHESIS** (145 surviving claims)
 
 ## Supporting claims
 
@@ -149,6 +149,10 @@ Status: **NEW HYPOTHESIS** (141 surviving claims)
 - (0.80) On topic world models and curiosity-driven learning, Curiosity-driven Exploration for Mapless Navigation with Deep Reinforcement Learning reports: This paper investigates exploration strategies of Deep Reinforcement Learning (DRL) methods to learn navigation policies for mobile robots. — [source](https://doi.org/10.48550/arXiv.1804.00456)
 - (0.80) On topic world models and curiosity-driven learning, Optical spectropolarimetry of two $γ$-ray-emitting narrow-line Seyfert 1 galaxies: A probe of broad-line region geometry reports: The discovery of $γ$-ray-emitting narrow-line Seyfert 1 ($γ$-NLSy1) galaxies by Fermi challenged the conventional picture of relativistic jet formation in AGN. — [source](http://arxiv.org/abs/2612.15471v1)
 - (0.80) On topic world models and curiosity-driven learning, Proof or Hack? Hacks are Contagious, Intelligence is Less So reports: AI systems are starting to solve scientific problems beyond human reach. — [source](http://arxiv.org/abs/2612.15466v1)
+- (0.80) On topic world models and curiosity-driven learning, A dark matter halo in NGC 6397? The role of tides and stellar distances reports: Whether globular clusters (GCs) formed within their own dark matter halo remains an open question. — [source](http://arxiv.org/abs/2612.27219v1)
+- (0.75) On topic world models and curiosity-driven learning, Conformal uniformization of the CLE carpet reports: For $8/3 < κ\leq 4$, $\mathrm{CLE}_κ$ is a random collection of loops giving a geometric description of scaling limits of several 2D statistical mechanics models at criticality. — [source](http://arxiv.org/abs/2612.27200v1)
+- (0.75) On topic world models and curiosity-driven learning, FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones reports: In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. — [source](http://arxiv.org/abs/2612.31333v1)
+- (0.75) On topic world models and curiosity-driven learning, Regular black holes as exact vacuum solutions in mixed scalar-$f(R)$ gravity reports: Regular black holes are useful models to explore how singularities may be avoided. — [source](http://arxiv.org/abs/2612.31327v1)
 - (0.71) On topic world models and curiosity-driven learning, of Suﬃcient Statistic Time Series for Active Inference reports: (no abstract) — [source](https://www.semanticscholar.org/paper/b4ac341c718db504c56edd6ccc037b60bfb4fd24)
 - (0.71) On topic world models and curiosity-driven learning, Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design reports: AI agents can design circuit boards, but they have no unit tests to check their own edits. — [source](http://arxiv.org/abs/2612.27211v1)
 - (0.67) On topic world models and curiosity-driven learning, Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing reports: Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. — [source](http://arxiv.org/abs/2612.06310v1)

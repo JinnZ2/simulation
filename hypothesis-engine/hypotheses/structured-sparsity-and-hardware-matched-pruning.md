@@ -1,6 +1,6 @@
 # Hypothesis draft: structured sparsity and hardware-matched pruning
 
-_Regenerated 2026-12-17T12:14:59+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-21T13:59:40+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic structured sparsity and hardware-matched pruning, GPU implementation of mixed quantum-classical Liouville molecular dynamics without momentum jump reports: We implemented on GPU a mixed quantum-classical Liouville molecular dynamics simulation based on a momentum-jump-free theory.
 
-Status: **NEW HYPOTHESIS** (166 surviving claims)
+Status: **NEW HYPOTHESIS** (169 surviving claims)
 
 ## Supporting claims
 
@@ -165,13 +165,15 @@ dependence. — [source](https://doi.org/10.56201/wjimt.v9.no12.2025.pg271.302)
 - (0.80) On topic structured sparsity and hardware-matched pruning, Asymptotic Stability of Stationary Solutions of a Drift-Diffusion System for Electrical Discharge in MEMS Micro-Gaps reports: We study the stability of steady states of a drift-diffusion-Poisson model for electrical discharge in MEMS micro-gaps, with Townsend ionisation and attachment. — [source](http://arxiv.org/abs/2612.07893v1)
 - (0.80) On topic structured sparsity and hardware-matched pruning, Sharp exhaustive Lipschitz stability for a linearized Calderón problem reports: We prove sharp Lipschitz stability for a two-dimensional linearized Calderón problem at the unit conductivity, with the Neumann-to-Dirichlet data measured in the Hilbert-Schmidt norm. — [source](http://arxiv.org/abs/2612.07951v1)
 - (0.80) On topic structured sparsity and hardware-matched pruning, CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights reports: Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. — [source](http://arxiv.org/abs/2612.07945v1)
+- (0.80) On topic structured sparsity and hardware-matched pruning, Symmetry Breaking in QED$_3$ from Anti-de Sitter Space reports: We study 3d QED with an even number $N_f$ of fermions and gauge coupling $e^2$ in rigid AdS$_3$ with radius $L$. — [source](http://arxiv.org/abs/2612.19013v1)
+- (0.80) On topic structured sparsity and hardware-matched pruning, Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting reports: Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. — [source](http://arxiv.org/abs/2612.18959v1)
+- (0.80) On topic structured sparsity and hardware-matched pruning, Beyond Compliance: Norm Internalisation in Multi-Agent Systems reports: Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. — [source](http://arxiv.org/abs/2612.19031v1)
+- (0.80) On topic structured sparsity and hardware-matched pruning, Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing reports: Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. — [source](http://arxiv.org/abs/2612.19001v1)
 - (0.78) On topic structured sparsity and hardware-matched pruning, Bridging the Gap between Unstructured SpMM and Structured Sparse Tensor Cores reports: The acceleration of Sparse-dense Matrix Multiplication (SpMM) using Tensor Cores (TCs) in GPUs has recently garnered significant attention. — [source](https://doi.org/10.1145/3712285.3759849)
 - (0.78) On topic structured sparsity and hardware-matched pruning, Coruscant: Co-Designing GPU Kernel and Sparse Tensor Core to Advocate Unstructured Sparsity in Efficient LLM Inference reports: In the era of large language models (LLMs) and long-context generation, model compression techniques such as pruning, quantization, and distillation offer effective ways to reduce memory usage. — [source](https://doi.org/10.1145/3725843.3756065)
 - (0.75) On topic structured sparsity and hardware-matched pruning, Mustafar: Promoting Unstructured Sparsity for KV Cache Pruning in LLM Inference reports: We demonstrate that unstructured sparsity significantly improves KV cache compression for LLMs, enabling sparsity levels up to 70% without compromising accuracy or requiring fine-tuning. — [source](https://doi.org/10.48550/arXiv.2505.22913)
-- (0.75) On topic structured sparsity and hardware-matched pruning, Symmetry Breaking in QED$_3$ from Anti-de Sitter Space reports: We study 3d QED with an even number $N_f$ of fermions and gauge coupling $e^2$ in rigid AdS$_3$ with radius $L$. — [source](http://arxiv.org/abs/2612.19013v1)
-- (0.75) On topic structured sparsity and hardware-matched pruning, Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting reports: Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. — [source](http://arxiv.org/abs/2612.18959v1)
-- (0.75) On topic structured sparsity and hardware-matched pruning, Beyond Compliance: Norm Internalisation in Multi-Agent Systems reports: Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. — [source](http://arxiv.org/abs/2612.19031v1)
-- (0.75) On topic structured sparsity and hardware-matched pruning, Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing reports: Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. — [source](http://arxiv.org/abs/2612.19001v1)
+- (0.75) On topic structured sparsity and hardware-matched pruning, Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators reports: Rapid rotation complicates the process of computing asteroseismic oscillations and tidally driven waves in stars and gaseous planets. — [source](http://arxiv.org/abs/2612.27218v1)
+- (0.75) On topic structured sparsity and hardware-matched pruning, An Improved Rescaled Perceptron Algorithm for Differentially Private Linear Programming reports: We consider the problem of finding a solution to a general linear program in the setting where the main constraints are the private data of individuals, and the goal is to design an $(ε,δ)$-differentially private algorithm that satisfies as many of the constraints as possible. — [source](http://arxiv.org/abs/2612.27201v1)
 - (0.71) On topic structured sparsity and hardware-matched pruning, Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation reports: Robot reward modeling faces two challenges: generalizing across tasks and accurately tracking progress in long-horizon manipulation. — [source](http://arxiv.org/abs/2611.24926v1)
 - (0.71) On topic structured sparsity and hardware-matched pruning, Strong edge coloring of bipartite graphs with restricted Ore-degree reports: In a strong edge coloring, any two edges that are incident or joined by a third edge receive distinct colors. — [source](http://arxiv.org/abs/2612.15484v1)
 - (0.71) On topic structured sparsity and hardware-matched pruning, Is 2:4 Sparsity Still Worth It? Semi-Structured Sparsity versus Quantization in LLM Inference reports: NVIDIA tensor cores have supported 2:4 semi-structured sparsity since Ampere, and the pattern composes with quantization. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-15)] — [source](https://doi.org/10.48550/arXiv.2610.28947)
@@ -182,6 +184,7 @@ dependence. — [source](https://doi.org/10.56201/wjimt.v9.no12.2025.pg271.302)
 - (0.67) On topic structured sparsity and hardware-matched pruning, Matrix Factorisation Techniques for Path Signatures reports: Path signature transforms have become an increasingly popular tool in the analysis of sequential data. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-04)] — [source](http://arxiv.org/abs/2612.06256v1)
 - (0.67) On topic structured sparsity and hardware-matched pruning, Restricted sums in the prime affine plane and rank-two Property D reports: We prove Gao's rank-two Property D conjecture for every $n\ge2$. — [source](http://arxiv.org/abs/2612.07936v1)
 - (0.67) On topic structured sparsity and hardware-matched pruning, From Multi-Domain to Canted Single-Domain States for Efficient GHz Operation: Exchange Bias in Magnetoelectric Antennas reports: Magnetoelectric (ME) antennas radiate at acoustic rather than electromagnetic resonance, which shrinks them by up to five orders of magnitude, yet their coupling, quality factor and gain have improved only incrementally. — [source](http://arxiv.org/abs/2612.07911v1)
+- (0.67) On topic structured sparsity and hardware-matched pruning, Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation reports: Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. [restricted: narrower scope within structured sparsity and hardware-matched pruning (run 2026-12-17)] — [source](http://arxiv.org/abs/2612.27215v1)
 
 ## Contradicted/refuted claims
 
@@ -193,7 +196,6 @@ dependence. — [source](https://doi.org/10.56201/wjimt.v9.no12.2025.pg271.302)
 
 ## Open unknowns
 
-- [escape-hatch] On topic structured sparsity and hardware-matched pruning, Rephrase Before You Act: Characterizing and Mitigating Language Sensitivity in Vision-Language-Action
 - [escape-hatch] On topic structured sparsity and hardware-matched pruning, Revisiting Tabular Deep Regression: Objectives and the Limits of Global Early Stopping reports: While
 - [escape-hatch] On topic structured sparsity and hardware-matched pruning, Acceptance Is Not Speed: Length Inflation in Training-Free Lossy Speculative Decoding reports: Specul
 - [escape-hatch] On topic structured sparsity and hardware-matched pruning, Classical Verification of Quantum Computation Beyond the Polynomial Hierarchy reports: It is not know
@@ -203,3 +205,4 @@ dependence. — [source](https://doi.org/10.56201/wjimt.v9.no12.2025.pg271.302)
 - [escape-hatch] On topic structured sparsity and hardware-matched pruning, MMFlash: Faster Speculative Decoding for Vision-Language Models reports: Speculative decoding acceler
 - [escape-hatch] On topic structured sparsity and hardware-matched pruning, LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE reports: While video diffusion m
 - [escape-hatch] On topic structured sparsity and hardware-matched pruning, MINDI: The Missing Instance Dimension in Visual Foundation Models reports: Modern visual foundation m
+- [escape-hatch] On topic structured sparsity and hardware-matched pruning, metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs reports: Autoregressive 

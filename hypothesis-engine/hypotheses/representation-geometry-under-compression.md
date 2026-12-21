@@ -1,6 +1,6 @@
 # Hypothesis draft: representation geometry under compression
 
-_Regenerated 2026-12-17T12:14:59+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-21T13:59:40+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -20,7 +20,7 @@ Status: **NEW HYPOTHESIS** (9 surviving claims)
 - (0.80) On topic representation geometry under compression, Deep Generative Models through the Lens of the Manifold Hypothesis: A Survey and New Connections reports: In recent years there has been increased interest in understanding the interplay between deep generative models (DGMs) and the manifold hypothesis. [restricted: narrower scope within representation geometry under compression (run 2026-09-21)] — [source](https://doi.org/10.48550/arXiv.2404.02954)
 - (0.80) On topic representation geometry under compression, Rethinking Centered Kernel Alignment in Knowledge Distillation reports: Knowledge distillation has emerged as a highly effective method for bridging the representation discrepancy between large-scale models and lightweight models. [restricted: narrower scope within representation geometry under compression (run 2026-09-28)] — [source](https://doi.org/10.48550/arXiv.2401.11824)
 - (0.80) On topic representation geometry under compression, A gene informed benchmark for BioScoring of pathology foundation models reports: Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. — [source](http://arxiv.org/abs/2611.34930v1)
-- (0.75) On topic representation geometry under compression, FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition reports: Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. — [source](http://arxiv.org/abs/2612.19012v1)
+- (0.80) On topic representation geometry under compression, FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition reports: Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. — [source](http://arxiv.org/abs/2612.19012v1)
 
 ## Contradicted/refuted claims
 
