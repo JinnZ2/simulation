@@ -1,6 +1,6 @@
 # Hypothesis draft: representation geometry under compression
 
-_Regenerated 2026-12-21T13:59:40+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-24T13:06:34+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic representation geometry under compression, Modular Functors with Singularities from Vertex Operator Algebras Beyond Rigidity and Finiteness reports: For a vertex operator algebra $V$ and a suitable category of its modules, we propose a construction for spaces of conformal blocks organized into an open-closed modular functor with singularities.
 
-Status: **NEW HYPOTHESIS** (9 surviving claims)
+Status: **NEW HYPOTHESIS** (10 surviving claims)
 
 ## Supporting claims
 
@@ -21,6 +21,7 @@ Status: **NEW HYPOTHESIS** (9 surviving claims)
 - (0.80) On topic representation geometry under compression, Rethinking Centered Kernel Alignment in Knowledge Distillation reports: Knowledge distillation has emerged as a highly effective method for bridging the representation discrepancy between large-scale models and lightweight models. [restricted: narrower scope within representation geometry under compression (run 2026-09-28)] — [source](https://doi.org/10.48550/arXiv.2401.11824)
 - (0.80) On topic representation geometry under compression, A gene informed benchmark for BioScoring of pathology foundation models reports: Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. — [source](http://arxiv.org/abs/2611.34930v1)
 - (0.80) On topic representation geometry under compression, FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition reports: Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. — [source](http://arxiv.org/abs/2612.19012v1)
+- (0.75) On topic representation geometry under compression, Sharp Polynomial Upper Bounds for Anticanonical Volumes reports: For every positive integer $n$, we prove that there is a constant $C_n$, depending only on $n$, such that $Vol(-K_X) \leq C_n ε^{-(2^n-n-1)}$ whenever $X$ admits an $ε$-lc log Fano boundary. — [source](http://arxiv.org/abs/2610.10537v1)
 
 ## Contradicted/refuted claims
 

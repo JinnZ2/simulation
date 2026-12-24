@@ -1,6 +1,6 @@
 # Hypothesis draft: compression composition and ordering
 
-_Regenerated 2026-12-21T13:59:40+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-24T13:06:34+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic compression composition and ordering, Model Compression with Keras Pruning and Post-Training Quantization reports: This talks about the techniques used to compress a model as well as improve the inference latency: training a baseline model, fine-tuning it with magnitude-based weight pruning to high sparsity, and then exporting a deployment-ready TensorFlow Lite (TFLite) model using post-training quantization (PT
 
-Status: **NEW HYPOTHESIS** (56 surviving claims)
+Status: **NEW HYPOTHESIS** (59 surviving claims)
 
 ## Supporting claims
 
@@ -67,6 +67,9 @@ Status: **NEW HYPOTHESIS** (56 surviving claims)
 - (0.80) On topic compression composition and ordering, Multifractality meets Quantum Designs reports: Ensembles of random states that reproduce the first $k$ moments of the Haar measure, known as quantum state $k$-designs, are a central resource in quantum information and a hallmark of ergodicity. — [source](http://arxiv.org/abs/2612.19025v1)
 - (0.75) On topic compression composition and ordering, An Efficient DCT-Based Image Compression System Based on Laplacian Transparent Composite Model reports: (no abstract) — [source](https://doi.org/10.1109/TIP.2014.2383324)
 - (0.75) On topic compression composition and ordering, Prune-then-Quantize or Quantize-then-Prune? Understanding the Impact of Compression Order in Joint Model Compression reports: What happens when multiple compression methods are combined-does the order in which they are applied matter? — [source](https://doi.org/10.48550/arXiv.2603.18426)
+- (0.75) On topic compression composition and ordering, Design Debt in Neural Retrieval: Encoders Should Read Like BM25 reports: Neural retrievers are typically fine-tuned from general-purpose encoders, thereby inheriting design choices that were not made with retrieval in mind-what we call design debt. — [source](http://arxiv.org/abs/2612.31336v1)
+- (0.75) On topic compression composition and ordering, The Harness: One Agent Harness for Anything that Acts reports: Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. — [source](http://arxiv.org/abs/2612.39739v1)
+- (0.75) On topic compression composition and ordering, Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models reports: Designing microstructures with prescribed effective properties requires generative models that produce realistic structures on demand. — [source](http://arxiv.org/abs/2612.39738v1)
 - (0.67) On topic compression composition and ordering, Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use reports: Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. — [source](http://arxiv.org/abs/2612.15470v1)
 
 ## Contradicted/refuted claims

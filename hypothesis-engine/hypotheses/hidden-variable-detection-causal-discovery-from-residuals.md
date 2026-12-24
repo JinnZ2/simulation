@@ -1,6 +1,6 @@
 # Hypothesis draft: hidden variable detection / causal discovery from residuals
 
-_Regenerated 2026-12-21T13:59:40+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-24T13:06:34+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Hypothesis statement
 
@@ -8,7 +8,7 @@ Across corroborated findings, the following claims survived staked testing (beta
 
 > On topic hidden variable detection / causal discovery from residuals, Mixed identities for simple locally finite groups reports: A mixed identity of a group is a nontrivial word with constants that vanishes under every substitution of its variables.
 
-Status: **NEW HYPOTHESIS** (61 surviving claims)
+Status: **NEW HYPOTHESIS** (63 surviving claims)
 
 ## Supporting claims
 
@@ -65,14 +65,16 @@ Status: **NEW HYPOTHESIS** (61 surviving claims)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages reports: Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. — [source](http://arxiv.org/abs/2612.06303v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, Integrable Landau--Zener Hamiltonians of Majorana fermions reports: We introduce a family of $N$ explicitly time-dependent integrable multistate Landau--Zener (MLZ) Hamiltonians, $H_1,\ldots,H_N$. — [source](http://arxiv.org/abs/2612.07973v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, Intrinsic multiplicity of OB stars from Gaia DR4 epoch astrometry: binary fraction and period distributions across mass and age reports: Binary statistics of massive stars are crucial input for binary evolution theories and population synthesis models. — [source](http://arxiv.org/abs/2612.19019v1)
+- (0.80) On topic hidden variable detection / causal discovery from residuals, DeFormer: Latent-Based Music Source Separation Beyond Four Stems reports: In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. — [source](http://arxiv.org/abs/2612.27220v1)
 - (0.80) On topic hidden variable detection / causal discovery from residuals, From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift reports: JWST observations of high-redshift supermassive black holes challenge models of black hole (BH) seeding and growth. — [source](http://arxiv.org/abs/2612.27207v1)
-- (0.75) On topic hidden variable detection / causal discovery from residuals, DeFormer: Latent-Based Music Source Separation Beyond Four Stems reports: In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. — [source](http://arxiv.org/abs/2612.27220v1)
+- (0.75) On topic hidden variable detection / causal discovery from residuals, Individualized predictive uncertainty via distributional random forests reports: Reliable prediction requires knowing not only what to predict but how much to trust each prediction. [restricted: narrower scope within hidden variable detection / causal discovery from residuals (run 2026-12-17)] — [source](http://arxiv.org/abs/2612.19021v1)
 - (0.71) On topic hidden variable detection / causal discovery from residuals, High-recall causal discovery for autocorrelated time series with latent confounders reports: We present a new method for linear and nonlinear, lagged and contemporaneous constraint-based causal discovery from observational time series in the presence of latent confounders. — [source](https://doi.org/10.48550/arXiv.2007.01884)
 - (0.71) On topic hidden variable detection / causal discovery from residuals, What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network? reports: It is easy to record the loss or weight norm at each step of neural network training. — [source](http://arxiv.org/abs/2611.37938v1)
 - (0.67) On topic hidden variable detection / causal discovery from residuals, Causal discovery from time-series discrete data in the presence of latent confounders. reports: Learning causal structures from discrete time series data presents significant challenges, particularly in the presence of unobserved variables, or latent confounders, which are frequently encountered in real-world scenarios. — [source](https://doi.org/10.1016/j.neunet.2026.109426)
 - (0.67) On topic hidden variable detection / causal discovery from residuals, Causal Discovery for time series from multiple datasets with latent contexts reports: Causal discovery from time series data is a typical problem setting across the sciences. — [source](https://www.semanticscholar.org/paper/a36cefa2643a9bfa3a40c4543a2ffee3cbfc117e)
 - (0.67) On topic hidden variable detection / causal discovery from residuals, High-recall causal discovery for autocorrelated time series with latent confounders reports: We present a new method for linear and nonlinear, lagged and contemporaneous constraint-based causal discovery from observational time series in the presence of latent confounders. — [source](https://www.semanticscholar.org/paper/311c8cc775770257d43b6e4e26f6b6470d0cb02a)
 - (0.67) On topic hidden variable detection / causal discovery from residuals, RoboJEPA: Scaling Robotic Latent World Models reports: Latent world models have shown a remarkable ability to predict future states and to plan in the real world. — [source](http://arxiv.org/abs/2610.10515v1)
+- (0.67) On topic hidden variable detection / causal discovery from residuals, Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference reports: Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. — [source](http://arxiv.org/abs/2612.39758v1)
 
 ## Contradicted/refuted claims
 
