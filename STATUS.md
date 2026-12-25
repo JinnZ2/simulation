@@ -8,7 +8,7 @@ next-steps section is hand-written and survives regeneration.*
 
 **12 experiments run** — 4 supported, 6 refuted, 2 inconclusive.
 
-**159 tests pass** (sims 93, simulation 42, hypothesis-engine 24).
+**160 tests pass** (sims 93, simulation 42, hypothesis-engine 25).
 
 **`frame-instruments` passes per arm** (arm a 36, arm b 36) — two independent builds of one work order, counted apart rather than summed. See `frame-instruments/ARMS.md`.
 
