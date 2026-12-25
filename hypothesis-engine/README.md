@@ -1,9 +1,9 @@
 # hypothesis-engine
 
 Autonomous, **stdlib-only, deterministic** research pipeline. It queries free scholarly APIs,
-stakes each finding as a falsifiable claim, tests claims by cross-source corroboration,
-reformulates failures until an escape hatch fires, scans for hidden variables, and consolidates
-survivors into hypothesis drafts. No LLM in the loop — it runs free on GitHub runners.
+stakes each finding as a falsifiable claim, collects word-count votes on it from other abstracts
+(a hint; only a measurement can drop or confirm a claim, and nothing measures yet), scans for
+hidden variables, and consolidates the claims into hypothesis drafts. No LLM in the loop — it runs free on GitHub runners.
 
 Design doc: [`docs/hypothesis_engine.md`](docs/hypothesis_engine.md).
 
