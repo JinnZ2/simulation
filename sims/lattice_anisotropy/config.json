@@ -44,5 +44,5 @@
     "exposure": "Auger-like: accept with weight max(0, cos(dec + 35 deg)) for dec < 45 deg, else 0"
   },
   "stdlib_only": true,
-  "co_authored": "Kavik + Claude, 2026-11-01, CC0"
+  "co_authored": "JinnZ2 + Claude, 2026-11-01, CC0"
 }
