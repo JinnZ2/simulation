@@ -1,6 +1,6 @@
 # Hypothesis draft: representation geometry under compression
 
-_Regenerated 2026-12-28T15:19:07+00:00 by hypothesis_engine.py — do not hand-edit._
+_Regenerated 2026-12-31T13:49:12+00:00 by hypothesis_engine.py — do not hand-edit._
 
 ## Supporting claims
 
@@ -65,6 +65,7 @@ Nothing here has been measured. The votes count supporting and contradicting wor
 - (votes: 0 for / 0 against) On topic representation geometry under compression, Degree fluctuations in the dense regime of dynamic scale-free percolation reports: We study two stationary dynamic versions of a long-range inhomogeneous random graph on $\mathbb Z^d$. — [source](http://arxiv.org/abs/2612.41422v1)
 - (votes: 0 for / 0 against) On topic representation geometry under compression, Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction reports: We compute protected D4--D2--D0 indices on compact Calabi--Yau hypersurfaces by following the flux and point excitations of a wrapped M5-brane to large volume. — [source](http://arxiv.org/abs/2612.41451v1)
 - (votes: 0 for / 0 against) On topic representation geometry under compression, Theory and applications of Hardy-space resultants reports: We extend the polynomial resultant to pairs of functions in the Hardy space of the disk. — [source](http://arxiv.org/abs/2612.41445v1)
+- (votes: 0 for / 0 against) On topic representation geometry under compression, An individual bound towards the Ramanujan conjecture reports: Assuming Artin holomorphy over $\mathbb Q$, we obtain the bound $1/2-1/m^2$ towards the generalized Ramanujan conjecture at every place for unitary cuspidal automorphic representations of $\mathrm{GL}_m$ over $\mathbb Q$ with $m\ge5$. — [source](http://arxiv.org/abs/2612.49154v1)
 - (votes: 0 for / 1 against) On topic representation geometry under compression, Finite groups as full automorphism groups of holomorphic vertex operator algebras reports: For every finite group $G$ and every sufficiently large integer $m$, we construct a strongly rational holomorphic vertex operator algebra $V$ of central charge $3456m$ with $V_1=0$ and $\dim V_2=m$. — [source](http://arxiv.org/abs/2612.41424v1)
 
 ## Hidden-variable suspects
